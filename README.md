@@ -14,7 +14,7 @@ URL, size and SHA-256.
 |`collections/index.json`|Entry point: every published collection with its manifest path|
 |`collections/<id>/collection.json`|One collection: name, art direction, license, evaluation|
 |`collections/<id>/assets.json`|Every asset of that collection, with file URLs and checksums|
-|`library.json`|The library snapshot thingyard.com shows: collections, objects and scenes with their media URLs|
+|`library.json`|The library snapshot thingyard.com shows: collections, objects and scenes with their media URLs. An object may also carry `media.preview`, a light GLB (at most 50,000 triangles) shown while the model loads, with `geometry.previewTriangles` and `geometry.previewSizeBytes`|
 |`contributions/<id>.json`|Generations proposed for the registry, awaiting import (see [contributions/README.md](contributions/README.md))|
 |`schemas/*.schema.json`|JSON Schemas (draft 2020-12) for every document above|
 |`scripts/validate.mjs`|Validates the index, collections and contributions against the schemas|
