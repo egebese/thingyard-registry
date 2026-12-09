@@ -1,5 +1,7 @@
 # Thingyard registry
 
+![Thingyard](https://files.thingyard.com/brand/readme-banner.webp)
+
 The open data behind [thingyard.com](https://thingyard.com): collections of 3D assets, the
 contributions proposed for them, and the JSON Schemas that define both. Everything here is
 plain JSON. Model files are not stored in this repository; each manifest references them by
