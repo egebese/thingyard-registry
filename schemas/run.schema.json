@@ -1,0 +1,343 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "run.schema.json",
+  "title": "Generation run",
+  "description": "Persistent record of one generation run. Lets a restarted process resume without paying twice. Internal: contains provider request identifiers.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "run_id",
+    "created_at",
+    "updated_at",
+    "objective",
+    "recipe",
+    "provider",
+    "limits",
+    "assets"
+  ],
+  "properties": {
+    "schema_version": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "run_id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "objective": {
+      "type": "string",
+      "minLength": 1
+    },
+    "recipe": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "version",
+        "sha256"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "version": {
+          "$ref": "common.schema.json#/$defs/semver"
+        },
+        "sha256": {
+          "$ref": "common.schema.json#/$defs/sha256"
+        }
+      }
+    },
+    "provider": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "model",
+        "interface",
+        "interface_version"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "model": {
+          "type": "string"
+        },
+        "interface": {
+          "enum": ["genmedia-cli", "contribution"]
+        },
+        "interface_version": {
+          "type": "string"
+        }
+      }
+    },
+    "limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "concurrency",
+        "max_attempts_per_asset",
+        "max_requests",
+        "max_cost_usd",
+        "timeout_seconds"
+      ],
+      "properties": {
+        "concurrency": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_attempts_per_asset": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_requests": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_cost_usd": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "timeout_seconds": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "asset_id",
+          "slug",
+          "state",
+          "attempts"
+        ],
+        "properties": {
+          "asset_id": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "slug": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "state": {
+            "enum": [
+              "planned",
+              "generated",
+              "failed"
+            ]
+          },
+          "attempts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/attempt"
+            }
+          },
+          "selected_attempt": {
+            "description": "Attempt whose file represents the asset. When absent, the latest completed attempt does.",
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "attempt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "attempt",
+        "request_key",
+        "request_id",
+        "status",
+        "input",
+        "estimated_cost_usd",
+        "submitted_at",
+        "completed_at",
+        "duration_seconds",
+        "error",
+        "output",
+        "local",
+        "reused"
+      ],
+      "properties": {
+        "attempt": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "request_key": {
+          "description": "sha256 of endpoint and canonical input; identifies duplicate requests.",
+          "$ref": "common.schema.json#/$defs/sha256"
+        },
+        "request_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "enum": [
+            "submitted",
+            "completed",
+            "failed"
+          ]
+        },
+        "input": {
+          "type": "object"
+        },
+        "estimated_cost_usd": {
+          "type": "number",
+          "minimum": 0
+        },
+        "submitted_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "completed_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "duration_seconds": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "error": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "class",
+                "message",
+                "retryable"
+              ],
+              "properties": {
+                "class": {
+                  "enum": [
+                    "invalid_request",
+                    "content_policy",
+                    "auth",
+                    "billing",
+                    "provider",
+                    "timeout",
+                    "invalid_output",
+                    "unknown"
+                  ]
+                },
+                "message": {
+                  "type": "string"
+                },
+                "retryable": {
+                  "type": "boolean"
+                }
+              }
+            }
+          ]
+        },
+        "output": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "url",
+                "content_type",
+                "file_size",
+                "preview_url"
+              ],
+              "properties": {
+                "url": {
+                  "$ref": "common.schema.json#/$defs/httpsUrl"
+                },
+                "content_type": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "file_size": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "preview_url": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "local": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "path",
+                "sha256",
+                "size_bytes"
+              ],
+              "properties": {
+                "path": {
+                  "description": "Path relative to the run directory.",
+                  "type": "string"
+                },
+                "sha256": {
+                  "$ref": "common.schema.json#/$defs/sha256"
+                },
+                "size_bytes": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              }
+            }
+          ]
+        },
+        "reused": {
+          "description": "True when an identical earlier request was reused instead of paying again.",
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

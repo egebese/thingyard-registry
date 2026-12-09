@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "common.schema.json",
+  "title": "Shared definitions",
+  "$defs": {
+    "schemaVersion": {
+      "description": "Version of the data contract this document follows.",
+      "const": "0.1.0"
+    },
+    "id": {
+      "description": "Stable lowercase identifier: letters, digits and single hyphens.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 96
+    },
+    "semver": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "category": {
+      "description": "Dotted taxonomy path, root first, e.g. mechanical.motors.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*(\\.[a-z0-9]+(-[a-z0-9]+)*)*$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "httpsUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "storageProvider": {
+      "description": "Where the bytes live. Consumers must treat the URL as opaque and verify sha256.",
+      "enum": ["fal-cdn", "cloudflare-r2", "s3", "huggingface", "self-hosted"]
+    },
+    "fileRef": {
+      "description": "A binary file stored outside Git, identified by content hash.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["provider", "format", "url", "sha256", "size_bytes"],
+      "properties": {
+        "provider": { "$ref": "#/$defs/storageProvider" },
+        "format": { "enum": ["glb"] },
+        "url": { "$ref": "#/$defs/httpsUrl" },
+        "sha256": { "$ref": "#/$defs/sha256" },
+        "size_bytes": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "imageRef": {
+      "description": "A preview image stored outside Git.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["provider", "format", "url", "sha256", "size_bytes", "width", "height"],
+      "properties": {
+        "provider": { "$ref": "#/$defs/storageProvider" },
+        "format": { "enum": ["webp"] },
+        "url": { "$ref": "#/$defs/httpsUrl" },
+        "sha256": { "$ref": "#/$defs/sha256" },
+        "size_bytes": { "type": "integer", "minimum": 1 },
+        "width": { "type": "integer", "minimum": 1 },
+        "height": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "lifecycle": {
+      "description": "Promotion state. Only `published` documents belong in the public registry.",
+      "enum": ["generated", "staged", "processed", "validated", "reviewed", "approved", "published", "rejected"]
+    },
+    "evaluationStatus": {
+      "enum": ["pending", "passed", "passed_with_warnings", "failed", "requires_review", "approved", "rejected"]
+    },
+    "license": {
+      "description": "Distribution terms. `identifier` stays null until redistribution rights are verified.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["identifier", "distribution_verified"],
+      "properties": {
+        "identifier": {
+          "description": "SPDX license identifier, or null when no license has been assigned.",
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "distribution_verified": {
+          "description": "True only when the right to redistribute under `identifier` has been verified.",
+          "type": "boolean"
+        },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}

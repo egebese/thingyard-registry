@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "collection.schema.json",
+  "title": "Collection",
+  "description": "A coordinated group of assets with a shared visual and technical identity.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "id", "name", "description", "version", "lifecycle", "categories",
+    "asset_count", "art_direction", "intended_use", "cover_preview", "contact_sheet",
+    "recipe_id", "recipe_version", "assets_manifest", "evaluation", "license"
+  ],
+  "properties": {
+    "schema_version": { "$ref": "common.schema.json#/$defs/schemaVersion" },
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "description": { "type": "string", "minLength": 1, "maxLength": 1000 },
+    "version": { "$ref": "common.schema.json#/$defs/semver" },
+    "lifecycle": { "$ref": "common.schema.json#/$defs/lifecycle" },
+    "categories": {
+      "description": "Root taxonomy categories present in the assets manifest.",
+      "type": "array",
+      "items": { "$ref": "common.schema.json#/$defs/category" },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "asset_count": {
+      "description": "Number of assets in the assets manifest. Derived, never hand-written.",
+      "type": "integer",
+      "minimum": 1
+    },
+    "art_direction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["style", "realism", "summary", "material_palette"],
+      "properties": {
+        "style": { "$ref": "common.schema.json#/$defs/id" },
+        "realism": { "enum": ["realistic", "stylized", "abstract"] },
+        "summary": { "type": "string", "minLength": 1 },
+        "material_palette": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 1 }
+      }
+    },
+    "intended_use": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "cover_preview": { "anyOf": [{ "$ref": "common.schema.json#/$defs/imageRef" }, { "type": "null" }] },
+    "contact_sheet": { "anyOf": [{ "$ref": "common.schema.json#/$defs/imageRef" }, { "type": "null" }] },
+    "recipe_id": { "$ref": "common.schema.json#/$defs/id" },
+    "recipe_version": { "$ref": "common.schema.json#/$defs/semver" },
+    "assets_manifest": { "description": "Path of the assets manifest relative to this file.", "const": "assets.json" },
+    "evaluation": {
+      "description": "Collection-level cohesion assessment.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["cohesion"],
+      "properties": {
+        "cohesion": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status", "score", "notes"],
+          "properties": {
+            "status": { "enum": ["pending", "passed", "passed_with_warnings", "failed", "requires_review"] },
+            "score": { "type": ["number", "null"], "minimum": 1, "maximum": 5 },
+            "notes": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      }
+    },
+    "license": { "$ref": "common.schema.json#/$defs/license" }
+  }
+}

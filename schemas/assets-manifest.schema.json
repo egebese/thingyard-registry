@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "assets-manifest.schema.json",
+  "title": "Assets manifest",
+  "description": "Every asset of one collection.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "collection_id", "assets"],
+  "properties": {
+    "schema_version": { "$ref": "common.schema.json#/$defs/schemaVersion" },
+    "collection_id": { "$ref": "common.schema.json#/$defs/id" },
+    "assets": {
+      "type": "array",
+      "items": { "$ref": "asset.schema.json" },
+      "minItems": 1
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "registry-index.schema.json",
+  "title": "Registry index",
+  "description": "Entry point of a static file-based registry.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "collections"],
+  "properties": {
+    "schema_version": { "$ref": "common.schema.json#/$defs/schemaVersion" },
+    "collections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "version", "path", "asset_count", "categories"],
+        "properties": {
+          "id": { "$ref": "common.schema.json#/$defs/id" },
+          "name": { "type": "string", "minLength": 1 },
+          "version": { "$ref": "common.schema.json#/$defs/semver" },
+          "path": { "description": "Collection manifest path relative to the index.", "type": "string", "pattern": "^[a-z0-9-]+/collection\\.json$" },
+          "asset_count": { "type": "integer", "minimum": 1 },
+          "categories": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/category" } }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,538 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "asset.schema.json",
+  "title": "Asset",
+  "description": "Metadata for one reusable 3D asset. See docs/asset-format.md for which fields are measured, recorded or declared.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "name",
+    "description",
+    "collection_id",
+    "category",
+    "tags",
+    "lifecycle",
+    "style",
+    "geometry",
+    "files",
+    "previews",
+    "generation",
+    "quality",
+    "compatibility",
+    "license"
+  ],
+  "properties": {
+    "schema_version": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    },
+    "collection_id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "category": {
+      "$ref": "common.schema.json#/$defs/category"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/id"
+      },
+      "uniqueItems": true
+    },
+    "lifecycle": {
+      "$ref": "common.schema.json#/$defs/lifecycle"
+    },
+    "style": {
+      "description": "Declared art direction, inherited from the collection recipe.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "direction",
+        "realism",
+        "materials"
+      ],
+      "properties": {
+        "direction": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "realism": {
+          "enum": [
+            "realistic",
+            "stylized",
+            "abstract"
+          ]
+        },
+        "materials": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        }
+      }
+    },
+    "geometry": {
+      "description": "Measured from the original file. Never estimated or copied from the prompt.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "vertices",
+        "triangles",
+        "mesh_count",
+        "material_count",
+        "texture_count",
+        "dimensions",
+        "unit",
+        "scale_basis",
+        "up_axis",
+        "uv_available",
+        "normals_available",
+        "topology"
+      ],
+      "properties": {
+        "vertices": {
+          "description": "Vertices as stored in the file (split at UV and normal seams).",
+          "type": "integer",
+          "minimum": 1
+        },
+        "triangles": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "mesh_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "material_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "texture_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "dimensions": {
+          "description": "Axis-aligned bounding box size in file units, glTF axes (Y up).",
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "x",
+            "y",
+            "z"
+          ],
+          "properties": {
+            "x": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "y": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "z": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          }
+        },
+        "unit": {
+          "description": "glTF's nominal unit.",
+          "const": "meter"
+        },
+        "scale_basis": {
+          "description": "`arbitrary`: the size has no real-world meaning. `provider-estimated`: the provider scaled the model to its own estimate of real-world size; the estimate is not verified.",
+          "enum": [
+            "arbitrary",
+            "provider-estimated"
+          ]
+        },
+        "up_axis": {
+          "const": "Y"
+        },
+        "uv_available": {
+          "type": "boolean"
+        },
+        "normals_available": {
+          "type": "boolean"
+        },
+        "topology": {
+          "description": "Measured after welding vertices that share a position within `weld_tolerance`.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "weld_tolerance",
+            "welded_vertices",
+            "connected_components",
+            "boundary_edges",
+            "non_manifold_edges",
+            "degenerate_faces",
+            "watertight"
+          ],
+          "properties": {
+            "weld_tolerance": {
+              "type": "number",
+              "minimum": 0
+            },
+            "welded_vertices": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "connected_components": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "boundary_edges": {
+              "description": "Edges used by exactly one face.",
+              "type": "integer",
+              "minimum": 0
+            },
+            "non_manifold_edges": {
+              "description": "Edges used by three or more faces.",
+              "type": "integer",
+              "minimum": 0
+            },
+            "degenerate_faces": {
+              "description": "Faces with zero area.",
+              "type": "integer",
+              "minimum": 0
+            },
+            "watertight": {
+              "description": "True when there are no boundary and no non-manifold edges.",
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    },
+    "files": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "original",
+        "processed"
+      ],
+      "properties": {
+        "original": {
+          "$ref": "common.schema.json#/$defs/fileRef"
+        },
+        "processed": {
+          "description": "Derivative produced by processing; null when none exists.",
+          "anyOf": [
+            {
+              "$ref": "common.schema.json#/$defs/fileRef"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "previews": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "preset",
+        "hero",
+        "thumbnail",
+        "views"
+      ],
+      "properties": {
+        "preset": {
+          "description": "Render preset used for every preview of this asset.",
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "hero": {
+          "$ref": "common.schema.json#/$defs/imageRef"
+        },
+        "thumbnail": {
+          "$ref": "common.schema.json#/$defs/imageRef"
+        },
+        "views": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "view",
+              "image"
+            ],
+            "properties": {
+              "view": {
+                "enum": [
+                  "front",
+                  "rear",
+                  "left",
+                  "right",
+                  "top",
+                  "three-quarter"
+                ]
+              },
+              "image": {
+                "$ref": "common.schema.json#/$defs/imageRef"
+              }
+            }
+          }
+        }
+      }
+    },
+    "generation": {
+      "description": "Recorded from the generation request. Outputs are not guaranteed reproducible.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "method",
+        "ai_generated",
+        "provider",
+        "model",
+        "recipe_id",
+        "recipe_version",
+        "parameters",
+        "generated_at"
+      ],
+      "properties": {
+        "method": {
+          "enum": [
+            "text-to-3d"
+          ]
+        },
+        "ai_generated": {
+          "const": true
+        },
+        "provider": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "recipe_id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "recipe_version": {
+          "$ref": "common.schema.json#/$defs/semver"
+        },
+        "parameters": {
+          "description": "Provider parameters sent with the request, excluding the prompt (see the recipe).",
+          "type": "object"
+        },
+        "generated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "quality": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "technical",
+        "visual",
+        "review"
+      ],
+      "properties": {
+        "technical": {
+          "description": "Deterministic checks on the file and its measured geometry.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "warnings"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "passed",
+                "passed_with_warnings",
+                "failed"
+              ]
+            },
+            "warnings": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "visual": {
+          "description": "Rubric-based assessment of the rendered previews.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "rubric_version",
+            "score",
+            "warnings"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "passed",
+                "passed_with_warnings",
+                "failed",
+                "requires_review"
+              ]
+            },
+            "rubric_version": {
+              "type": "string",
+              "minLength": 1
+            },
+            "score": {
+              "description": "Mean rubric score from 1 to 5, or null when not scored.",
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 1,
+              "maximum": 5
+            },
+            "warnings": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "review": {
+          "description": "Human decision. Separate from automated evaluation.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "reviewer",
+            "reviewed_at"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "pending",
+                "approved",
+                "rejected"
+              ]
+            },
+            "reviewer": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "reviewed_at": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "compatibility": {
+      "description": "Reserved for attachment and snapping data. Empty until a fitting pipeline exists.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reference_mesh",
+        "attachment_points",
+        "snap_points"
+      ],
+      "properties": {
+        "reference_mesh": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "attachment_points": {
+          "type": "array",
+          "maxItems": 0
+        },
+        "snap_points": {
+          "type": "array",
+          "maxItems": 0
+        }
+      }
+    },
+    "license": {
+      "$ref": "common.schema.json#/$defs/license"
+    }
+  },
+  "if": {
+    "type": "object",
+    "properties": {
+      "lifecycle": {
+        "const": "published"
+      }
+    },
+    "required": [
+      "lifecycle"
+    ]
+  },
+  "then": {
+    "type": "object",
+    "properties": {
+      "license": {
+        "type": "object",
+        "properties": {
+          "identifier": {
+            "type": "string"
+          },
+          "distribution_verified": {
+            "const": true
+          }
+        }
+      },
+      "quality": {
+        "type": "object",
+        "properties": {
+          "technical": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "enum": [
+                  "passed",
+                  "passed_with_warnings"
+                ]
+              }
+            }
+          },
+          "review": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "const": "approved"
+              },
+              "reviewer": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

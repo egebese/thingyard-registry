@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "contribution.schema.json",
+  "title": "Contribution",
+  "description": "Models someone generated in Studio, proposed for the registry as a recipe plus the fal outputs it produced. Stored as contributions/<id>.json and imported with `o3d import`.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "id", "created_at", "recipe", "outputs"],
+  "properties": {
+    "schema_version": { "$ref": "common.schema.json#/$defs/schemaVersion" },
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "contributor": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "github": { "type": "string", "pattern": "^[A-Za-z0-9-]{1,39}$" }
+      }
+    },
+    "recipe": { "$ref": "recipe.schema.json" },
+    "outputs": {
+      "description": "One output per recipe asset, keyed by asset slug.",
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["endpoint_id", "request_id", "model_url", "generated_at"],
+        "properties": {
+          "endpoint_id": { "const": "hunyuan-3d/v3.6/text-to-3d" },
+          "request_id": { "type": "string", "minLength": 1 },
+          "model_url": { "type": "string", "pattern": "^https://([a-z0-9-]+\\.)*fal\\.media/" },
+          "thumbnail_url": {
+            "anyOf": [
+              { "type": "string", "pattern": "^https://([a-z0-9-]+\\.)*fal\\.media/" },
+              { "type": "null" }
+            ]
+          },
+          "generated_at": { "type": "string", "format": "date-time" }
+        }
+      }
+    }
+  }
+}
