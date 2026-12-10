@@ -648,8 +648,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9417096,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1912372
+    "previewTriangles": 20000,
+    "previewSizeBytes": 751692
    },
    "quality": {},
    "license": {
@@ -664,7 +664,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7aa/QydQPjA6-RMhdTHVeD-DN_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/4qMgvncddVrxLjYQdC6kr_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/UYB0wKN6VbVg0qTFX5hF2_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2da/jvsFPv_lbyTJW9pkNyr_8_preview.glb"
    },
    "id": "medieval-stonework-vol-02-round-tower",
    "name": "Round Tower",
@@ -694,8 +694,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9108380,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1899472
+    "previewTriangles": 20000,
+    "previewSizeBytes": 748780
    },
    "quality": {},
    "license": {
@@ -710,7 +710,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7aa/zqwfvb3b3mWIQ4XBendp2_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/SqUAWx97NRIpDS5w69VZ6_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/4Mm5cOwL_eWFsqIl5fq68_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2da/UbTXLCxzPJETwQek2AdJo_preview.glb"
    },
    "id": "medieval-stonework-vol-02-square-turret",
    "name": "Corner Turret",
@@ -740,8 +740,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9111356,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1920464
+    "previewTriangles": 19998,
+    "previewSizeBytes": 759604
    },
    "quality": {},
    "license": {
@@ -756,7 +756,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7ab/0MouDwLa0oHYrHLbwE4Z3_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/n7daNVnxw_R1lFzJAva8d_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/m6YzTtFppEB9OFuV5Hlzw_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2da/XGDhlcTJsOfd6110Y2M5P_preview.glb"
    },
    "id": "medieval-stonework-vol-02-gatehouse",
    "name": "Gatehouse",
@@ -786,8 +786,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8671152,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1756052
+    "previewTriangles": 20000,
+    "previewSizeBytes": 678300
    },
    "quality": {},
    "license": {
@@ -802,7 +802,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7ab/L4qJRBnR4i_TotLNNsr0X_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/pg5nB1vHZOeTyhZoU59ZI_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/P7CG2ZhOTiB4vrbm-Uel3_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2da/M13Y313Yur_d0zhCvt9uE_preview.glb"
    },
    "id": "medieval-stonework-vol-02-stone-bridge",
    "name": "Stone Bridge",
@@ -832,8 +832,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9063440,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1877896
+    "previewTriangles": 19999,
+    "previewSizeBytes": 739456
    },
    "quality": {},
    "license": {
@@ -848,7 +848,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7ab/joZz3Avrup_njTzcanI6R_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/PfEGitIAMcStBV6dtSE8f_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/osiLepvMBhWY0IHbdrBPb_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2da/D5NG_J42uW_Ij67sR_aZc_preview.glb"
    },
    "id": "medieval-stonework-vol-02-spiral-stair",
    "name": "Spiral Stair",
@@ -878,8 +878,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8274888,
-    "previewTriangles": 49997,
-    "previewSizeBytes": 1732416
+    "previewTriangles": 20000,
+    "previewSizeBytes": 673328
    },
    "quality": {},
    "license": {
@@ -894,7 +894,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7ac/62UP7WRmT32M-gMLGtqWA_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/sezdWut8Meh6XOLlsT8BD_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/OSh4oax0BBXVZbYBphcPk_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2da/O_IOchoxvfBAQb_z4sq6J_preview.glb"
    },
    "id": "medieval-stonework-vol-02-cross-vault",
    "name": "Cross Vault Bay",
@@ -924,8 +924,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8823504,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1853296
+    "previewTriangles": 20000,
+    "previewSizeBytes": 730676
    },
    "quality": {},
    "license": {
@@ -940,7 +940,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7ae/VHQJNRRLKblVhltYxZejy_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/LySFoEWLby_o3dip2InQ1_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/1sDUmyL_3kCrDx67TZK3x_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2da/fXyHpjcNSuPAku7BCCCHG_preview.glb"
    },
    "id": "medieval-stonework-vol-02-arcade",
    "name": "Cloister Arcade",
@@ -970,8 +970,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7878828,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1657320
+    "previewTriangles": 19995,
+    "previewSizeBytes": 633244
    },
    "quality": {},
    "license": {
@@ -986,7 +986,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7b0/TrBx_XwWIZJXfjMAvF57l_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/qE8IH-0gtsbS5n2LB4zXI_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/6kZ0Xiduxe7PSaxikijGc_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2da/eI9wk_HTrofkpwFzA5hoh_preview.glb"
    },
    "id": "medieval-stonework-vol-02-flying-buttress",
    "name": "Flying Buttress",
@@ -1016,8 +1016,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 7161744,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1471344
+    "previewTriangles": 19998,
+    "previewSizeBytes": 553896
    },
    "quality": {},
    "license": {
@@ -1032,7 +1032,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7b0/Z_MvFuqU0QTiccrP7RM2h_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/AxO7oWTZCE6UMvuOoJyU0_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/EeEhzR22VHEwL98hbDouS_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2da/9S2KThhWy1WvrvxabAGkk_preview.glb"
    },
    "id": "medieval-stonework-vol-02-chimney-stack",
    "name": "Chimney Stack",
@@ -1062,8 +1062,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8261864,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1746308
+    "previewTriangles": 19996,
+    "previewSizeBytes": 695976
    },
    "quality": {},
    "license": {
@@ -1078,7 +1078,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7b2/bDyKivUDmNxETxAakAHUc_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/1LCgVcAs77Y5GZ_bd0Tot_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/qUVQSWwUCbMvjbRz-taA2_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2da/vYKqkVjZFj7VNqg1CSvh9_preview.glb"
    },
    "id": "medieval-stonework-vol-02-balcony",
    "name": "Stone Balcony",
@@ -1108,8 +1108,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8586444,
-    "previewTriangles": 49998,
-    "previewSizeBytes": 1837012
+    "previewTriangles": 20000,
+    "previewSizeBytes": 743028
    },
    "quality": {},
    "license": {
@@ -1124,7 +1124,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7b3/EoOdXZHAX6vbQPX7DqTFE_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/yB8H_ChXMHxtYcsy0bhJA_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/_0PEPwxA3tWeY9tlpx91N_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2da/OepvFkNgQD6HNWFd9Epoz_preview.glb"
    },
    "id": "medieval-stonework-vol-02-oriel-window",
    "name": "Oriel Window",
@@ -1154,8 +1154,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8686140,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1772356
+    "previewTriangles": 20000,
+    "previewSizeBytes": 676164
    },
    "quality": {},
    "license": {
@@ -1170,7 +1170,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7b5/DJLUU4PVt2C8ZsC4OzHvm_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/4ugIT6C7MLch8tL70odHz_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/6xBv0MCkV4nPk_bG1CXd8_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2da/Jd3Sljew0S0dAlezuBYF6_preview.glb"
    },
    "id": "medieval-stonework-vol-02-wall-fountain",
    "name": "Wall Fountain",
@@ -1200,8 +1200,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 9134996,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 2208080
+    "previewTriangles": 20000,
+    "previewSizeBytes": 756136
    },
    "quality": {},
    "license": {
@@ -1216,7 +1216,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7b7/-mRxHdDTcsEzkKef4RhzJ_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/AUFoxyqJ59UrHg4_V0x95_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/qrMuZhCBCrghqZ9d0SN_i_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/t4O2-tBEbWq_DLOSERJxl_preview.glb"
    },
    "id": "forest-floor-vol-02-oak-tree",
    "name": "Old Oak Tree",
@@ -1246,8 +1246,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8388324,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1796392
+    "previewTriangles": 19998,
+    "previewSizeBytes": 705696
    },
    "quality": {},
    "license": {
@@ -1262,7 +1262,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7b8/RoacnGNnK_iC6vnHh2xKl_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/3ugJUdcZCJX6zbt4_ux88_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/xYrlkPtObgcyNNPsRj3H__preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/YThcWWcpZe7c1201jiAR0_preview.glb"
    },
    "id": "forest-floor-vol-02-pine-tree",
    "name": "Scots Pine",
@@ -1292,8 +1292,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8388456,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 2159560
+    "previewTriangles": 20000,
+    "previewSizeBytes": 809264
    },
    "quality": {},
    "license": {
@@ -1308,7 +1308,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7b8/19rjYMuNLbnw4KrqGUPlm_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/_SrDbbYIdL2hvVgLV-e9x_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/AqgdsaFSf1nLy7o_Ubv5O_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/KquKy9yVxS7BCqy5OOQ4Z_preview.glb"
    },
    "id": "forest-floor-vol-02-birch-tree",
    "name": "Birch Tree",
@@ -1338,8 +1338,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8354676,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1791996
+    "previewTriangles": 20000,
+    "previewSizeBytes": 700880
    },
    "quality": {},
    "license": {
@@ -1354,7 +1354,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7b9/Dhh8dgSZL5oflbafezN3T_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/mHtxyj9iqcyezSDkuGQOA_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/lJ7rFiYZHlqDjydN40y3e_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/oqVSvBHE3uVKAcN3VzfOd_preview.glb"
    },
    "id": "forest-floor-vol-02-dead-tree",
    "name": "Dead Tree",
@@ -1384,8 +1384,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7561052,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1446628
+    "previewTriangles": 19999,
+    "previewSizeBytes": 557220
    },
    "quality": {},
    "license": {
@@ -1400,7 +1400,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7ba/PNQY0INcTgDdnhQrQfYLa_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/jH7yqSzQprazCGrQjnKpl_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/jsX6CL9qiuo9o6P_TvzLz_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/ZSZ1IhUZ3LIC2oLcuvxU__preview.glb"
    },
    "id": "forest-floor-vol-02-sapling",
    "name": "Young Spruce",
@@ -1430,8 +1430,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7058692,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1508720
+    "previewTriangles": 19996,
+    "previewSizeBytes": 564248
    },
    "quality": {},
    "license": {
@@ -1446,7 +1446,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b8bd/FqT8AcLS2qotyJRtLDcfU_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/YRDmQEEOmEAwmx-JDL0qG_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/90hMLkJKI_2wEzCx2mIZb_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/IGONv-7VId534mSAAv5M__preview.glb"
    },
    "id": "forest-floor-vol-02-bush",
    "name": "Hazel Bush",
@@ -1476,8 +1476,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 7308796,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1590516
+    "previewTriangles": 19999,
+    "previewSizeBytes": 635524
    },
    "quality": {},
    "license": {
@@ -1492,7 +1492,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7bd/KcmMGRzlugL4M3TI071MG_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/64-2XNq1JZAoUHEEj8txX_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/o2I-Bbmhe6LXq-Wdr2xcq_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/9-QxF6VXNOy5fKVcOVB_p_preview.glb"
    },
    "id": "forest-floor-vol-02-bramble",
    "name": "Bramble Thicket",
@@ -1522,8 +1522,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8894572,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1740152
+    "previewTriangles": 20000,
+    "previewSizeBytes": 662984
    },
    "quality": {},
    "license": {
@@ -1538,7 +1538,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7be/3vwcHQW9L8v9om3xNW9oO_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/mLLTo5aZg68R3kVnCh2DS_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/H18fdRULt84Ofmt_q_Onq_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/nMkJP6K73uzvBoTPBq88r_preview.glb"
    },
    "id": "forest-floor-vol-02-rock-outcrop",
    "name": "Rock Outcrop",
@@ -1568,8 +1568,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7855300,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1609344
+    "previewTriangles": 20000,
+    "previewSizeBytes": 604348
    },
    "quality": {},
    "license": {
@@ -1584,7 +1584,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7bf/wPI3Oi-QuRC2Y8--v32Nl_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/MQO6DqkUVmEOnFICV30rt_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/f6YJ5mxztWPRwkpzsE0JI_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/gcRYx-kfNziVZUmU7QvWF_preview.glb"
    },
    "id": "forest-floor-vol-02-rock-arch",
    "name": "Rock Arch",
@@ -1614,8 +1614,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8746244,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1904108
+    "previewTriangles": 19996,
+    "previewSizeBytes": 651604
    },
    "quality": {},
    "license": {
@@ -1630,7 +1630,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7c1/n_u7ITr7tIwm3FXIDPyxy_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/XusBkpmWGXLCWUzB2Phul_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/ekmEHgmnwQQs8J-Ik61Os_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/dFxE3SXU_Ew9p76TVhtAb_preview.glb"
    },
    "id": "forest-floor-vol-02-standing-stone",
    "name": "Standing Stone",
@@ -1660,8 +1660,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7217856,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1564140
+    "previewTriangles": 19977,
+    "previewSizeBytes": 561292
    },
    "quality": {},
    "license": {
@@ -1676,7 +1676,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7c2/sgtFYdmwsHG7rGgrkD1_E_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a1/eMRIj_rCPgD21Y_BqYGSH_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f7/QD6bRUGvb5RAFbdnuTE13_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/iP3Qr5-MM4ugm1_QJwefp_preview.glb"
    },
    "id": "forest-floor-vol-02-stream-stones",
    "name": "Stream Stones",
@@ -1706,8 +1706,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9592536,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1942148
+    "previewTriangles": 20000,
+    "previewSizeBytes": 712108
    },
    "quality": {},
    "license": {
@@ -1722,7 +1722,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7c3/1GoL8-NQ5HBUhGR6FJrLs_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/JBe4yzcFFZntMYSdNuTuf_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/ySlwLEbWPJRfgKgO7FAHh_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/yBllLKLIpOiu124gWwqh7_preview.glb"
    },
    "id": "forest-floor-vol-02-log-pile",
    "name": "Mossy Log Pile",
@@ -1752,8 +1752,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8890296,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1749624
+    "previewTriangles": 19995,
+    "previewSizeBytes": 660880
    },
    "quality": {},
    "license": {
@@ -1768,7 +1768,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7c4/d_27bd4W6_iuecADLflY1_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/KDZLxNnWU6ASkFcuGLk3y_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/2_FWtgm6XgQ1Je29sZEv1_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/jk1tGLFVgdKVtSACJz2TQ_preview.glb"
    },
    "id": "character-gear-vol-02-leg-armour",
    "name": "Leg Armour",
@@ -1798,8 +1798,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 8555708,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1695540
+    "previewTriangles": 19993,
+    "previewSizeBytes": 621436
    },
    "quality": {},
    "license": {
@@ -1814,7 +1814,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7c5/5CKLv5WU_vh3K6Dbc2ppk_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/WZpu5WVAd0EuP6eXBpN-R_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/-MDblPWLs1DRl1ojEOXvz_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/evrH2Jg0TX3-fOSjHasCL_preview.glb"
    },
    "id": "character-gear-vol-02-arm-armour",
    "name": "Arm Armour",
@@ -1844,8 +1844,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8739772,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1724660
+    "previewTriangles": 19996,
+    "previewSizeBytes": 651596
    },
    "quality": {},
    "license": {
@@ -1860,7 +1860,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7c5/mUdiuJAEhw2g3pwSN3dFG_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/mYBIhYt0KYE3XkBkgmYMU_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/O3XQnKGamu1c_jMeiQ5GH_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/RAdMvskdVWmsKDbxb_18H_preview.glb"
    },
    "id": "character-gear-vol-02-gorget",
    "name": "Gorget",
@@ -1890,8 +1890,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 12376020,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 2910372
+    "previewTriangles": 20000,
+    "previewSizeBytes": 926784
    },
    "quality": {},
    "license": {
@@ -1906,7 +1906,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7c6/L-Cy7ss4x_IGFOvQgltZm_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/qenbaTNloSPnOF0NfVKXA_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/Xs4Z8Hb0nBXn11XzF4CIs_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/7b0lvPlb-KGd2jteA0mEb_preview.glb"
    },
    "id": "character-gear-vol-02-chainmail-coif",
    "name": "Mail Coif",
@@ -1936,8 +1936,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7987244,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1685464
+    "previewTriangles": 19954,
+    "previewSizeBytes": 611128
    },
    "quality": {},
    "license": {
@@ -1952,7 +1952,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7c6/j2jP0MxrgYx1tuzsyzazJ_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/Y-g_FEapPUD4rTQVY1GeK_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/nDJHRXFX37gG-l7WSzvjD_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/4I2soA5J5q2XSsoj56d90_preview.glb"
    },
    "id": "character-gear-vol-02-kite-shield",
    "name": "Kite Shield",
@@ -1982,8 +1982,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9139316,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1799448
+    "previewTriangles": 19999,
+    "previewSizeBytes": 650632
    },
    "quality": {},
    "license": {
@@ -1998,7 +1998,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7c8/kw09Kp2dRnB4aEC-l60hc_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/lAqUV0BJ14eHq_2pSl4sW_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/jyGHNnCpSJ-yJtkGBtj4v_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/L11-5Y4W5TPgiJ4n9Wsqc_preview.glb"
    },
    "id": "character-gear-vol-02-heater-shield",
    "name": "Heater Shield",
@@ -2028,8 +2028,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 6483424,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1505604
+    "previewTriangles": 19998,
+    "previewSizeBytes": 598236
    },
    "quality": {},
    "license": {
@@ -2044,7 +2044,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7c9/GQA0cwJ8Wd3FxS_e_8zFf_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/h6B_0gfW4de7ZDaFeGNoo_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/MdHNB4MtJumOJCwjXGDrL_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/JQjo7NR70yhiIjjuiQiyS_preview.glb"
    },
    "id": "character-gear-vol-02-longbow",
    "name": "Longbow",
@@ -2074,8 +2074,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 6691864,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1490500
+    "previewTriangles": 19982,
+    "previewSizeBytes": 579068
    },
    "quality": {},
    "license": {
@@ -2090,7 +2090,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7ca/au8v4oNNvem6yDmWV3QCd_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/N6jDkV46dAQoKllHPS80b_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/CznqJsKHxZe0qo684EZm__preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/VzF8bH7rxCLSmK-d_MqCe_preview.glb"
    },
    "id": "character-gear-vol-02-spear",
    "name": "Spear",
@@ -2120,8 +2120,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8262880,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1757400
+    "previewTriangles": 19999,
+    "previewSizeBytes": 652648
    },
    "quality": {},
    "license": {
@@ -2136,7 +2136,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7cb/cBsN2WVV7AfJK3o7GyLD-_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/QhsSMou46zg6onOvDRdU2_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/LnV3karU7oePrr0dlExmU_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/pMwfdokx2ieF8bM6sKeYM_preview.glb"
    },
    "id": "character-gear-vol-02-dagger",
    "name": "Rondel Dagger",
@@ -2166,8 +2166,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7121676,
-    "previewTriangles": 49986,
-    "previewSizeBytes": 1561664
+    "previewTriangles": 20000,
+    "previewSizeBytes": 587876
    },
    "quality": {},
    "license": {
@@ -2182,7 +2182,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7cd/2NEze6WBNQb7tAdIf_L4S_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/MeBLx0NjFBihyxNYbJj3u_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/T7mUXmQ9Pr_NvoMN9UdIR_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/QZWW8K-SnN-o7sshRD5IM_preview.glb"
    },
    "id": "character-gear-vol-02-mace",
    "name": "Flanged Mace",
@@ -2212,8 +2212,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 9017856,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1844416
+    "previewTriangles": 19999,
+    "previewSizeBytes": 680776
    },
    "quality": {},
    "license": {
@@ -2228,7 +2228,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7ce/Zjhu_I70RLcRa-wi5xAQk_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/8oUiuHBZSeqvxxnqHHYam_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/FvBxB6qG9svMg3DzTVcU__preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/WBA4seZnqJt45xlnriODl_preview.glb"
    },
    "id": "character-gear-vol-02-belt",
    "name": "Belt with Pouches",
@@ -2258,8 +2258,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7915576,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1529324
+    "previewTriangles": 19999,
+    "previewSizeBytes": 589008
    },
    "quality": {},
    "license": {
@@ -2274,7 +2274,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7d0/DoIOeoiLPXdQHk9PK6krr_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/QXm5LgD3tOUfkczcFnOEJ_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/DWqt1Jr4cElfizMOa1Y-S_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/XfXBFnHImIizRSK0cQzKU_preview.glb"
    },
    "id": "character-gear-vol-02-cloak",
    "name": "Hooded Cloak",
@@ -2304,8 +2304,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 11342296,
-    "previewTriangles": 49996,
-    "previewSizeBytes": 2626464
+    "previewTriangles": 19999,
+    "previewSizeBytes": 815952
    },
    "quality": {},
    "license": {
@@ -2320,7 +2320,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7d1/FvRuiCLzePAhtY1aG0zq9_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/6LjkBMjJFkaMyJwBt9V6Y_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/YfviJhs2mv4L29EATApA__preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/B_0kXcakRQ-aqNYzA97hU_preview.glb"
    },
    "id": "scifi-mechanical-vol-02-corridor-section",
    "name": "Corridor Section",
@@ -2350,8 +2350,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9195592,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1841916
+    "previewTriangles": 20000,
+    "previewSizeBytes": 719196
    },
    "quality": {},
    "license": {
@@ -2366,7 +2366,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7d2/0vGVYuNO7pbAUAkGqtx22_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/DhUYkTIIhyntaBoR-nBnx_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/kKO_RlX1_T4STeG0hJo_3_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/Yp7sHF5N2Qf25XNWzHOzJ_preview.glb"
    },
    "id": "scifi-mechanical-vol-02-blast-door",
    "name": "Blast Door",
@@ -2396,8 +2396,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9263408,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1937528
+    "previewTriangles": 20000,
+    "previewSizeBytes": 760832
    },
    "quality": {},
    "license": {
@@ -2412,7 +2412,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7d3/3R-8iQH1OdArYvQZfczyl_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/VFdiGvGhbJrDAfNiOMPJ4_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/nsTOr03ZcEcJmh4khvrKT_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/ihLHKpfQEvqWp-zYqcKNg_preview.glb"
    },
    "id": "scifi-mechanical-vol-02-airlock-hatch",
    "name": "Airlock Hatch",
@@ -2442,8 +2442,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9159644,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1893864
+    "previewTriangles": 19999,
+    "previewSizeBytes": 741892
    },
    "quality": {},
    "license": {
@@ -2458,7 +2458,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7d5/OMc0oSSwm1ts2RiObI8XE_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/SsXRP7z9zMO3EImlUoFwC_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/AjN28izuF11ImRHeY1t9o_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/EN3wvkteTYu-BSfrbSqFT_preview.glb"
    },
    "id": "scifi-mechanical-vol-02-generator",
    "name": "Field Generator",
@@ -2488,8 +2488,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 9345888,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1996828
+    "previewTriangles": 19999,
+    "previewSizeBytes": 772048
    },
    "quality": {},
    "license": {
@@ -2504,7 +2504,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7d6/NHNRt8h1gJmATHm0zLIq-_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/k7qK1Civs4fJW0mNzzqzV_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/vLJAIk93UbbJKkpRspCij_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/5VdLlnpzvCmjrn4yhqF2Q_preview.glb"
    },
    "id": "scifi-mechanical-vol-02-cable-trunk",
    "name": "Cable Trunk",
@@ -2534,8 +2534,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9757908,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 2119224
+    "previewTriangles": 20000,
+    "previewSizeBytes": 801756
    },
    "quality": {},
    "license": {
@@ -2550,7 +2550,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7d7/eor55FszhTjWO348pq2n6_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/3mssCVKL1bUxh14F6ktzT_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/g0g-eCw8x12hSYXcJfPMP_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/ohoTBj8xquRL07tcrlj2p_preview.glb"
    },
    "id": "scifi-mechanical-vol-02-pipe-junction",
    "name": "Pipe Junction",
@@ -2580,8 +2580,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 8805608,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1808136
+    "previewTriangles": 19999,
+    "previewSizeBytes": 727540
    },
    "quality": {},
    "license": {
@@ -2596,7 +2596,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7d9/Qqzzu-4FtoLnKaBP4LVdS_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/r-gyEU2pi5_lPYf8QBsO3_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/E9eOLkB8ivpK9DtiY7N0b_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/144xcUdXxD8vq-bIe32nB_preview.glb"
    },
    "id": "scifi-mechanical-vol-02-bulkhead-light",
    "name": "Bulkhead Light",
@@ -2626,8 +2626,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 10422980,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 2121504
+    "previewTriangles": 19999,
+    "previewSizeBytes": 754656
    },
    "quality": {},
    "license": {
@@ -2642,7 +2642,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7d9/s1MqxTMycy8W4170vSTBp_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/IHjGJVNqJMhQYlyE9tc88_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/fskmjE5XmUChaTdFXytnd_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/L6ADL_DiSNE1d6Y1r7EdH_preview.glb"
    },
    "id": "scifi-mechanical-vol-02-server-rack",
    "name": "Server Rack",
@@ -2672,8 +2672,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9610184,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 2126584
+    "previewTriangles": 20000,
+    "previewSizeBytes": 818280
    },
    "quality": {},
    "license": {
@@ -2688,7 +2688,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7da/mjmrBdwt5iUfKUV4qS27d_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/Dt6AaqpYjSbcIeo8_mMzC_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f8/ou-XynFvVoih5s4vSF20P_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/rtgpl_4lOQ3KyCPRT96kx_preview.glb"
    },
    "id": "scifi-mechanical-vol-02-cryo-pod",
    "name": "Cryo Pod",
@@ -2718,8 +2718,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 12010816,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 2712024
+    "previewTriangles": 19724,
+    "previewSizeBytes": 837692
    },
    "quality": {},
    "license": {
@@ -2734,7 +2734,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7dc/OCs9eo-olX44YOaanh_T1_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/MHTep1r_zu4eGta_wc1XE_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f9/jW5Ec8Dac4lESakESexO__preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/HwFEnslQz778ZehGBmVRY_preview.glb"
    },
    "id": "scifi-mechanical-vol-02-turret",
    "name": "Defence Turret",
@@ -2764,8 +2764,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9911280,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 2149172
+    "previewTriangles": 20000,
+    "previewSizeBytes": 820424
    },
    "quality": {},
    "license": {
@@ -2780,7 +2780,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7dc/4agcPh9T5vaiM5lhBSVaM_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/aAjSB9CJMqit8YUBuqJuL_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f9/rCarZkQDw4cPj5LLOVVqy_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/C6JQaIil6ANjeLlk4pLHq_preview.glb"
    },
    "id": "scifi-mechanical-vol-02-cargo-loader",
    "name": "Cargo Loader",
@@ -2810,8 +2810,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9664264,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 2067632
+    "previewTriangles": 19998,
+    "previewSizeBytes": 767500
    },
    "quality": {},
    "license": {
@@ -2826,7 +2826,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7de/zLWDzDPj-11qqzGn0mt65_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/w6gl4FztdxWmaEHaMf1bO_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f9/lCjityW49dqBeppDX0nUr_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/jrqoIKGTEZGGGkO_PvXwn_preview.glb"
    },
    "id": "scifi-mechanical-vol-02-fuel-tank",
    "name": "Fuel Tank",
@@ -2856,8 +2856,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8954636,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1894512
+    "previewTriangles": 19999,
+    "previewSizeBytes": 710504
    },
    "quality": {},
    "license": {
@@ -2872,7 +2872,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7df/C8iKzIKBOWp_k3W1oyI59_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/nDGSXg7nfsJ8uLRWSCVbS_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f9/cIRWQgq6rPz4owfquELDv_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/F5CJ8-LjDWVzw6EsXvPXM_preview.glb"
    },
    "id": "workshop-and-lab-vol-02-shelf-unit",
    "name": "Shelf Unit",
@@ -2902,8 +2902,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 7676340,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1649656
+    "previewTriangles": 19995,
+    "previewSizeBytes": 637016
    },
    "quality": {},
    "license": {
@@ -2918,7 +2918,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7e1/2-dcQhmXaCdkWdp61dXzZ_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/zcTE-VCX6LfCH0Sc_4G2q_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f9/B7GRXq4VAIIcaSx7xbhVF_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/CNifFUNbO5h44j9F4HjO0_preview.glb"
    },
    "id": "workshop-and-lab-vol-02-tool-board",
    "name": "Tool Board",
@@ -2948,8 +2948,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7553972,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1608012
+    "previewTriangles": 19978,
+    "previewSizeBytes": 612948
    },
    "quality": {},
    "license": {
@@ -2964,7 +2964,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7e2/TwabXdXEvW9ZkazqOFRk-_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/oscQQSuLkZBNrZ2TQSouB_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f9/aUpLHyvXt51nnITmMDqWg_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/jiZqk1hfAbuPZGdqdwsbA_preview.glb"
    },
    "id": "workshop-and-lab-vol-02-hand-plane",
    "name": "Hand Plane",
@@ -2994,8 +2994,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7795792,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1662048
+    "previewTriangles": 19974,
+    "previewSizeBytes": 654152
    },
    "quality": {},
    "license": {
@@ -3010,7 +3010,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7e3/jHcVqfVJPgna4-5ljMiWT_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/dxRhk26OkD8LtBvhlPn-k_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f9/uUTf9uw6qg6cd6UjuIwOQ_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/QnY4tOil-m_RCmFYE_RrC_preview.glb"
    },
    "id": "workshop-and-lab-vol-02-hand-drill",
    "name": "Hand Drill",
@@ -3040,8 +3040,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7699728,
-    "previewTriangles": 49997,
-    "previewSizeBytes": 1625372
+    "previewTriangles": 19998,
+    "previewSizeBytes": 643896
    },
    "quality": {},
    "license": {
@@ -3056,7 +3056,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7e4/_BMfYvicEAGRMiZDKueps_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/_E39cTXGYWPd5Z99x9VQw_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f9/RwV91-fXF-ZNtl9UXA6jD_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/YjkMpMKHBuCaMWfK1iYL5_preview.glb"
    },
    "id": "workshop-and-lab-vol-02-blowtorch",
    "name": "Brass Blowtorch",
@@ -3086,8 +3086,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7061772,
-    "previewTriangles": 49998,
-    "previewSizeBytes": 1556504
+    "previewTriangles": 20000,
+    "previewSizeBytes": 597964
    },
    "quality": {},
    "license": {
@@ -3102,7 +3102,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7e5/mTh9Ke9KNEihzmnTQdrtS_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/vb1Tsw3-PwfrHCnNx4Q7__og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f9/2CqkSMQWzfepoBCqkGLTw_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/TIKhbeIbJM7EzceV9AcnO_preview.glb"
    },
    "id": "workshop-and-lab-vol-02-oil-can",
    "name": "Oil Can",
@@ -3132,8 +3132,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7590896,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1684648
+    "previewTriangles": 19993,
+    "previewSizeBytes": 650840
    },
    "quality": {},
    "license": {
@@ -3148,7 +3148,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7e6/pXWk2M_gxqS-GKmKaboFN_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/3ueztrbQHNTyox4gvLLLf_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f9/0V5Gv3SsPx9GuAnHeZKzg_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/kCr03TSFSZxBOJuz3NYAZ_preview.glb"
    },
    "id": "workshop-and-lab-vol-02-retort-stand",
    "name": "Retort Stand",
@@ -3178,8 +3178,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7044788,
-    "previewTriangles": 49996,
-    "previewSizeBytes": 1529412
+    "previewTriangles": 19976,
+    "previewSizeBytes": 599632
    },
    "quality": {},
    "license": {
@@ -3194,7 +3194,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7e7/iC6g9hWibn3u6lgrwzI9K_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a2/13bGUbVdpxMjRCiYzuMoP_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f9/PTLhsnoCeiHErnolNbb2a_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2db/yncy_BwiZSTjn1fw9mevE_preview.glb"
    },
    "id": "workshop-and-lab-vol-02-bunsen-burner",
    "name": "Bunsen Burner",
@@ -3224,8 +3224,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8590936,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1806488
+    "previewTriangles": 19997,
+    "previewSizeBytes": 701692
    },
    "quality": {},
    "license": {
@@ -3240,7 +3240,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7e9/zkg8ASXJpv0jebpUuOxkd_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/BaXdtlEJrHwUZqKgzIzYi_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f9/KT2hJZgzIGkIoheCAFwAq_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/ysAjeVNVcr8wcJ1BEGMLm_preview.glb"
    },
    "id": "workshop-and-lab-vol-02-specimen-jars",
    "name": "Specimen Jars",
@@ -3270,8 +3270,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 7751860,
-    "previewTriangles": 49997,
-    "previewSizeBytes": 1646148
+    "previewTriangles": 19979,
+    "previewSizeBytes": 622676
    },
    "quality": {},
    "license": {
@@ -3286,7 +3286,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7e9/758TI4HMfV-1_EeJHx-ob_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/ODryzVrzjH9ezZkpGRFpl_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f9/LjBHK7wEaC6Q1KhHPlKkp_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/_LsR9EI6At5CrDmO6erYl_preview.glb"
    },
    "id": "workshop-and-lab-vol-02-voltmeter",
    "name": "Bench Voltmeter",
@@ -3316,8 +3316,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 8572444,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1771024
+    "previewTriangles": 19999,
+    "previewSizeBytes": 653096
    },
    "quality": {},
    "license": {
@@ -3332,7 +3332,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7eb/LH6EIu2N0l-CUPCwfWBI5_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/ZomsKGf-1Veut6L0uW9kQ_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f9/4V9Qr5e8zrsoRGOf40kkf_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/wEfgghZ3Z_Oof-aFApeu1_preview.glb"
    },
    "id": "workshop-and-lab-vol-02-measuring-tools",
    "name": "Measuring Tools",
@@ -3362,8 +3362,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 7275640,
-    "previewTriangles": 49998,
-    "previewSizeBytes": 1563432
+    "previewTriangles": 19973,
+    "previewSizeBytes": 611652
    },
    "quality": {},
    "license": {
@@ -3378,7 +3378,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7ec/KTT-RyqYYSR8FT5qvH5R9_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/2m7DZIW84P5Gofmr5bbZo_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f9/61i52P4-YE55UButtfQ_t_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/5iDkDDkvnvFKgvXCsy0KW_preview.glb"
    },
    "id": "workshop-and-lab-vol-02-stove",
    "name": "Workshop Stove",
@@ -3408,8 +3408,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8288220,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1739668
+    "previewTriangles": 19996,
+    "previewSizeBytes": 638108
    },
    "quality": {},
    "license": {
@@ -3424,7 +3424,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7ed/kldYa5tmrZFUoRQj2znsA_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/GIiSmMqxt0RRlhY0wQCkD_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8f9/PQCqzIJ0nl1fT8bAB-2_-_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/c7C4uDAUlIqlpvVF-Gj3u_preview.glb"
    },
    "id": "medieval-furniture-vol-01-trestle-table",
    "name": "Trestle Table",
@@ -3454,8 +3454,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7926288,
-    "previewTriangles": 49997,
-    "previewSizeBytes": 1689232
+    "previewTriangles": 19994,
+    "previewSizeBytes": 607260
    },
    "quality": {},
    "license": {
@@ -3470,7 +3470,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7ee/GMBmpjWVja_0Pnwf0xQ2W_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/g4aU9Ys_uuJ96-4QLYcV4_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/jLMaAEhTwrsF75iwgvHsx_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/lIfdWXlMCPevG9aNA9BaY_preview.glb"
    },
    "id": "medieval-furniture-vol-01-bench",
    "name": "Bench",
@@ -3500,8 +3500,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8601712,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1742224
+    "previewTriangles": 19997,
+    "previewSizeBytes": 642536
    },
    "quality": {},
    "license": {
@@ -3516,7 +3516,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7ef/x5lHiz9vEzDcwiFqp7wYc_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/5lTSFZvb3IOXfAx2EgPwm_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/dIcZ8Ot2Xb-XJAv2ms5F3_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/Y50zUTyZQHM2BI14zPv3y_preview.glb"
    },
    "id": "medieval-furniture-vol-01-chair",
    "name": "High-Backed Chair",
@@ -3546,8 +3546,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8961576,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1807004
+    "previewTriangles": 19995,
+    "previewSizeBytes": 696992
    },
    "quality": {},
    "license": {
@@ -3562,7 +3562,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7f0/XGqBahnBZoywEO0rZGsSZ_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/qIN9HqmM0LHDgih2TI9Gp_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/VoEG3cwJTQoxAtmWOSbag_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/KTBZqKCU1ujeNdq80avdY_preview.glb"
    },
    "id": "medieval-furniture-vol-01-chest",
    "name": "Iron-Bound Chest",
@@ -3592,8 +3592,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9199768,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1902148
+    "previewTriangles": 20000,
+    "previewSizeBytes": 727768
    },
    "quality": {},
    "license": {
@@ -3608,7 +3608,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7f1/5C0RW--BhpNdLiQ3cvQBm_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/k8WXg4wz1WFuCQ-ctMuoV_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/QLeMccBpPdN0Lxx5kAeK2_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/liZTL5xWQNI2olqUyNMmm_preview.glb"
    },
    "id": "medieval-furniture-vol-01-bed",
    "name": "Box Bed",
@@ -3638,8 +3638,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8478860,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1766600
+    "previewTriangles": 19998,
+    "previewSizeBytes": 661940
    },
    "quality": {},
    "license": {
@@ -3654,7 +3654,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7f2/DPdHtXEHJQWCjurtj2K94_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/cm6Ll8ru3oaJyNzgBqzGW_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/5qqmiQNVBYu1TaCmZnanY_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/q6Io1gNXIe1W32vZB_Oub_preview.glb"
    },
    "id": "medieval-furniture-vol-01-cupboard",
    "name": "Livery Cupboard",
@@ -3684,8 +3684,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9871360,
-    "previewTriangles": 49998,
-    "previewSizeBytes": 1762240
+    "previewTriangles": 20000,
+    "previewSizeBytes": 666108
    },
    "quality": {},
    "license": {
@@ -3700,7 +3700,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7f4/lCfKi4gveHTEcV00ZIGM9_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/PExI8mzkmUIUXRPpMjXdu_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/Jv5AIAJKb2oHwQazOpc9m_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/rtg3QBQOGvb39ayva8LMF_preview.glb"
    },
    "id": "medieval-furniture-vol-01-barrel",
    "name": "Oak Barrel",
@@ -3730,8 +3730,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7252224,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1551128
+    "previewTriangles": 19999,
+    "previewSizeBytes": 598916
    },
    "quality": {},
    "license": {
@@ -3746,7 +3746,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7f5/JN4zmRc32pypmfvxO5WsS_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/x8bdU5b9lBjXRWBrn6Li0_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/o9w2x08HeTDxUS95eNk21_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/IPmMh91PPwuncUjTRxc5Q_preview.glb"
    },
    "id": "medieval-furniture-vol-01-candle-stand",
    "name": "Candle Stand",
@@ -3776,8 +3776,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 7825888,
-    "previewTriangles": 49997,
-    "previewSizeBytes": 1646188
+    "previewTriangles": 19994,
+    "previewSizeBytes": 617380
    },
    "quality": {},
    "license": {
@@ -3792,7 +3792,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7f6/1Odhx1WYsaM08-VIAt4aa_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/biZYQxREdQ_I5G2uJKrBn_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/Bv05mrpHSXzT2cFw2LfRo_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/cW0rOGwgBYN9-IHABhcEQ_preview.glb"
    },
    "id": "medieval-furniture-vol-01-chandelier",
    "name": "Wheel Chandelier",
@@ -3822,8 +3822,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8465056,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1740456
+    "previewTriangles": 19993,
+    "previewSizeBytes": 651956
    },
    "quality": {},
    "license": {
@@ -3838,7 +3838,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7f7/AC8zQs9T_cUTv8yBccPGp_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/0SoWI0S4E034wj9XaRQG-_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/g-Xjnk2_K2m0sWkzHLuQl_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/IdnnTTip3rHpjEyCbddLW_preview.glb"
    },
    "id": "medieval-furniture-vol-01-washstand",
    "name": "Washstand",
@@ -3868,8 +3868,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8261296,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1759724
+    "previewTriangles": 20000,
+    "previewSizeBytes": 671452
    },
    "quality": {},
    "license": {
@@ -3884,7 +3884,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7f7/u4479kIM2Sv-J3d-CT681_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/YRMddCRIzSudYmz_0saTe_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/or1rv7tKRdDVPEghqPoNx_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/hlLnPKC5OYvHN-InP2M7u_preview.glb"
    },
    "id": "medieval-furniture-vol-01-spinning-wheel",
    "name": "Spinning Wheel",
@@ -3914,8 +3914,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 8113856,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1715376
+    "previewTriangles": 19969,
+    "previewSizeBytes": 611968
    },
    "quality": {},
    "license": {
@@ -3930,7 +3930,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7f9/r0ZtVvRjtl69T5qfNbCFi_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/ERuPyBgz9Z_Q4qCnA0SKM_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/LHUWyTr-F8WOJkoOZUhD6_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/uTcvYzEzccpAbza0FB0Bt_preview.glb"
    },
    "id": "medieval-furniture-vol-01-lectern",
    "name": "Lectern",
@@ -3960,8 +3960,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8471696,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1720492
+    "previewTriangles": 19997,
+    "previewSizeBytes": 647024
    },
    "quality": {},
    "license": {
@@ -3976,7 +3976,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7fa/9zPuoemwP5NtKVs2SoBYi_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/emOJUrMF0ZVgQw1Qslw-o_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/sQollJaI8DM6qUQxtUZu0_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/9_HaKyDbO9nDcY7k7UcPE_preview.glb"
    },
    "id": "vehicles-vol-01-horse-cart",
    "name": "Farm Cart",
@@ -4006,8 +4006,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9354060,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1907424
+    "previewTriangles": 19999,
+    "previewSizeBytes": 732088
    },
    "quality": {},
    "license": {
@@ -4022,7 +4022,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7fb/CCTCeJ3hDxeAE3674ZVrf_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/6TcK2w8pKNab5KbiEFAOw_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/U6pP6OoAkxnSHJsVoiWoP_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/Y5IVG4lUvfukhc9AIZqi4_preview.glb"
    },
    "id": "vehicles-vol-01-covered-wagon",
    "name": "Covered Wagon",
@@ -4052,8 +4052,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 8325288,
-    "previewTriangles": 49992,
-    "previewSizeBytes": 1711424
+    "previewTriangles": 19995,
+    "previewSizeBytes": 637048
    },
    "quality": {},
    "license": {
@@ -4068,7 +4068,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7fc/UAcIZu8TN0k5DZNZroh6p_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/qlufv6awppU1h5cz-dRax_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/bJGMEXEfr6poBQfoO0BHH_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/K2JbME6jAxTRuv34MtxXm_preview.glb"
    },
    "id": "vehicles-vol-01-wheelbarrow",
    "name": "Wheelbarrow",
@@ -4098,8 +4098,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9052032,
-    "previewTriangles": 49998,
-    "previewSizeBytes": 1882596
+    "previewTriangles": 20000,
+    "previewSizeBytes": 732928
    },
    "quality": {},
    "license": {
@@ -4114,7 +4114,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7fe/EooaskEnb0-y1OhtlehtP_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/PKuhBtVB-aSqkDpHuv5e1_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/mAlQ7xAd71H0RdnjeVFZT_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/EFRiDz063Si8KgUjL-gZu_preview.glb"
    },
    "id": "vehicles-vol-01-hand-cart",
    "name": "Market Hand Cart",
@@ -4144,8 +4144,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 8287052,
-    "previewTriangles": 49993,
-    "previewSizeBytes": 1710268
+    "previewTriangles": 20000,
+    "previewSizeBytes": 639580
    },
    "quality": {},
    "license": {
@@ -4160,7 +4160,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7fe/4bxVRjaOYQNqFPP8EqITw_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/9c_YrpZG6zOwRckyQSs_C_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/kLwtmZOub4p4iVvud3Cxa_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/OVxXGfCnbqL4whWHj5r5F_preview.glb"
    },
    "id": "vehicles-vol-01-rowing-boat",
    "name": "Rowing Boat",
@@ -4190,8 +4190,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8225740,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1672060
+    "previewTriangles": 19999,
+    "previewSizeBytes": 617464
    },
    "quality": {},
    "license": {
@@ -4206,7 +4206,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b7ff/lyLDed0LUOGo2uUZK1z07_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/o919YHXJ1YTb1Hk4pBWwh_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/jdXMJ45pphGACTZ3vzR-6_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/lST_0HF-uvGJoGG3Enxb1_preview.glb"
    },
    "id": "vehicles-vol-01-river-punt",
    "name": "River Punt",
@@ -4236,8 +4236,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8986136,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1818792
+    "previewTriangles": 19987,
+    "previewSizeBytes": 666092
    },
    "quality": {},
    "license": {
@@ -4252,7 +4252,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b800/VFLX9olh9akl_-gBV37OJ_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/58nXyXGgv_G9z5RpHA18x_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/0HA57BPqU-NVMREZ1r8Kp_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/PNMumddf5y94BbOQkCZdn_preview.glb"
    },
    "id": "vehicles-vol-01-mine-cart",
    "name": "Mine Cart",
@@ -4282,8 +4282,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8459968,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1766208
+    "previewTriangles": 20000,
+    "previewSizeBytes": 675600
    },
    "quality": {},
    "license": {
@@ -4298,7 +4298,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b801/z1aMJQTziaJjiJaQynDvq_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/mn7lfjR4Mz8ZGVhw26oNH_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/Bgd-Pe7CXFwvVUJMV2_Gq_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/XVHr8fK3AkrewhB7xiTPl_preview.glb"
    },
    "id": "vehicles-vol-01-forklift",
    "name": "Forklift Truck",
@@ -4328,8 +4328,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9394680,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1936956
+    "previewTriangles": 20000,
+    "previewSizeBytes": 742948
    },
    "quality": {},
    "license": {
@@ -4344,7 +4344,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b803/j_NGnAJwXe92_G5tb9pPQ_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/hBMQxwnsBwWQnduyabjd6_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/lUmvhTBhEaavCYHro0ueF_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/d9pKBrrrXfCjaEt3kADSQ_preview.glb"
    },
    "id": "vehicles-vol-01-tractor",
    "name": "Vintage Tractor",
@@ -4374,8 +4374,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8986204,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1920968
+    "previewTriangles": 19999,
+    "previewSizeBytes": 754220
    },
    "quality": {},
    "license": {
@@ -4390,7 +4390,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b804/a3W51zIlNkdjlqW4Gg8nX_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/SpCpFxyyr4wFxD8siZabd_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/vwD_1K2KFrWevB00GQSv4_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/vNUmSg82JNn45je3dUPb7_preview.glb"
    },
    "id": "vehicles-vol-01-motorcycle",
    "name": "Motorcycle",
@@ -4420,8 +4420,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9796784,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 2084036
+    "previewTriangles": 20000,
+    "previewSizeBytes": 797860
    },
    "quality": {},
    "license": {
@@ -4436,7 +4436,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b804/m3ee1FAGzF6hmJ2Y38YKm_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/hXY-Pe9_sg2Amy1Km4TTH_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/GDgk8v4Sdwi8LXa59qvGJ_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/5mFDZ0QZDeU81KOnpRlP9_preview.glb"
    },
    "id": "vehicles-vol-01-hover-bike",
    "name": "Hover Bike",
@@ -4466,8 +4466,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9638312,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 2089032
+    "previewTriangles": 20000,
+    "previewSizeBytes": 794836
    },
    "quality": {},
    "license": {
@@ -4482,7 +4482,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b806/wS2X0LG0zf16qj0N-r37x_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/DzHkO9ojPXfyST0NY2eM7_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/LBAVqYQEl-8F1OdyOgNum_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/O2jnE33ZmTv4f90L-BT6-_preview.glb"
    },
    "id": "vehicles-vol-01-rover",
    "name": "Exploration Rover",
@@ -4512,8 +4512,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 8810020,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1866436
+    "previewTriangles": 20000,
+    "previewSizeBytes": 712128
    },
    "quality": {},
    "license": {
@@ -4528,7 +4528,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b808/CMmn-WlxlzMf6fXlXCOIo_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/XrSbXWyrNIAZyyGXSUWAJ_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fa/YcsZr1tKqEIq0waJqeGdM_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/WJ4OI2zRb6QDgQWI3Hi0T_preview.glb"
    },
    "id": "creatures-vol-01-wolf",
    "name": "Grey Wolf",
@@ -4558,8 +4558,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8544388,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1772536
+    "previewTriangles": 20000,
+    "previewSizeBytes": 669296
    },
    "quality": {},
    "license": {
@@ -4574,7 +4574,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b808/TUivLAliTtGHFl9NrtSNE_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/xuSbLueQZsq5Njq58guUn_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fb/qt_NeifVlDVDdqIgU1jTa_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/ep_DqkpmQVG2dctiY9t-D_preview.glb"
    },
    "id": "creatures-vol-01-bear",
    "name": "Brown Bear",
@@ -4604,8 +4604,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7314360,
-    "previewTriangles": 49996,
-    "previewSizeBytes": 1554308
+    "previewTriangles": 19995,
+    "previewSizeBytes": 595320
    },
    "quality": {},
    "license": {
@@ -4620,7 +4620,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b80a/pe0iqKNWdFgHnG60-9hXR_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/ZnLmnqEpvbFm_rCzobt-H_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fb/iAs7qMsvn3vQ6tGm-qMy4_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/Ysr7Y-eVnwRwmiDVvs2pR_preview.glb"
    },
    "id": "creatures-vol-01-stag",
    "name": "Red Stag",
@@ -4650,8 +4650,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9097948,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1892364
+    "previewTriangles": 20000,
+    "previewSizeBytes": 687952
    },
    "quality": {},
    "license": {
@@ -4666,7 +4666,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b80b/kMphhhZzK6bpZWqG_wjKb_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/HJphBgIx9CqxQbBJ4BFWy_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fb/Zniol54iv0AQxMLWyHoce_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/6HCFKv6vyqsWJ1wFarFUh_preview.glb"
    },
    "id": "creatures-vol-01-boar",
    "name": "Wild Boar",
@@ -4696,8 +4696,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8911484,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1836716
+    "previewTriangles": 19999,
+    "previewSizeBytes": 664884
    },
    "quality": {},
    "license": {
@@ -4712,7 +4712,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b80c/CfbL3f0NIlKzvfeRMIuKe_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/1alcVRb1VOklMHJMyzPRA_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fb/2TXdakK-_K792HIA7DB8v_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/sCiUaEYbqfazfpibxpTfW_preview.glb"
    },
    "id": "creatures-vol-01-giant-spider",
    "name": "Giant Spider",
@@ -4742,8 +4742,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7583336,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1561172
+    "previewTriangles": 19992,
+    "previewSizeBytes": 611952
    },
    "quality": {},
    "license": {
@@ -4758,7 +4758,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b80d/gDqGaJvy9IhAV0kDT4Adf_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/C0xwn_8mlzBEBVAGnvDYJ_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fb/hcDP6FQotEHw_CYMwDJUg_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/-wpmfaEovUeogzT8D0iob_preview.glb"
    },
    "id": "creatures-vol-01-goblin",
    "name": "Goblin",
@@ -4788,8 +4788,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7488900,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1515868
+    "previewTriangles": 20000,
+    "previewSizeBytes": 607960
    },
    "quality": {},
    "license": {
@@ -4804,7 +4804,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b80e/i0yv767goMLHsQG1HnkRq_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/-R4X-mVOMk5MUvxd9EOES_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fb/QjRTRXxWZYwvJtrPFa63d_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/z687dAuQjkLD4G1I23LYy_preview.glb"
    },
    "id": "creatures-vol-01-troll",
    "name": "Cave Troll",
@@ -4834,8 +4834,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8053328,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1708636
+    "previewTriangles": 20000,
+    "previewSizeBytes": 674328
    },
    "quality": {},
    "license": {
@@ -4850,7 +4850,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b80f/A6e5DscFPQ-yP2nGo6sYq_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/awEjcGiVOro-2X2kFF9fY_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fb/xopA5hdbJS1buN2VGBSj__preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/dHyeYlpZHkdSBjmX0DVPx_preview.glb"
    },
    "id": "creatures-vol-01-skeleton",
    "name": "Skeleton Warrior",
@@ -4880,8 +4880,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7505368,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1559332
+    "previewTriangles": 19999,
+    "previewSizeBytes": 626816
    },
    "quality": {},
    "license": {
@@ -4896,7 +4896,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b810/9l-BEjZBUYDwJcOj52qHx_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a3/BHxoA34uuxEtVD6WFrQtN_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fb/4qFsKEyIz5OdUXFll-6Ii_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/QqWe29xOzTA2rHMgpkJD7_preview.glb"
    },
    "id": "creatures-vol-01-dragon-whelp",
    "name": "Young Dragon",
@@ -4926,8 +4926,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8869132,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1880996
+    "previewTriangles": 20000,
+    "previewSizeBytes": 746224
    },
    "quality": {},
    "license": {
@@ -4942,7 +4942,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b812/HuKSjph6K1fCapfII1jdE_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/qFidd6g_9WzTekzm4xPcn_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fb/xlKH5bPl_PWY2474AZshU_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/MA3vTkQdItWzGVl7oAaoG_preview.glb"
    },
    "id": "creatures-vol-01-griffin",
    "name": "Griffin",
@@ -4972,8 +4972,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8004372,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1647988
+    "previewTriangles": 20000,
+    "previewSizeBytes": 657720
    },
    "quality": {},
    "license": {
@@ -4988,7 +4988,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b812/Yt5orNlO2T9NTVFhKwkSW_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/VASyk7DXny54UGAsbVpEs_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fb/IYbh5_Lr1y2yihX148jNX_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/BU-e0sNAV9WRS09JaQ07Z_preview.glb"
    },
    "id": "creatures-vol-01-giant-rat",
    "name": "Giant Rat",
@@ -5018,8 +5018,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8358636,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1775120
+    "previewTriangles": 20000,
+    "previewSizeBytes": 682472
    },
    "quality": {},
    "license": {
@@ -5034,7 +5034,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b813/7IGut0Hixk9tMhEFy_WCj_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/TC8ZCr-TvAZZGqcr2wLJ7_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fb/nunqKVAE_6TbPwD-SoEdd_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/_tiJ4ZUc505KYs1X-UFCS_preview.glb"
    },
    "id": "creatures-vol-01-treant",
    "name": "Treant",
@@ -5064,8 +5064,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 8288932,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1721152
+    "previewTriangles": 19999,
+    "previewSizeBytes": 665148
    },
    "quality": {},
    "license": {
@@ -5080,7 +5080,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b814/ohZT8sLkcoCrocCvsGzkm_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/r9qKjywwcvUz9tD-H-1A8_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fb/apYKYy8mtMskic_xYzGxO_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/mqMjcyoCfmy-5TOPBVl5o_preview.glb"
    },
    "id": "medieval-stonework-vol-01-double-door",
    "name": "Arched Double Door",
@@ -5110,8 +5110,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8524268,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1760376
+    "previewTriangles": 19997,
+    "previewSizeBytes": 697196
    },
    "quality": {},
    "license": {
@@ -5126,7 +5126,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b815/U9lbByTNNAC8qu-WtM47m_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/Ny9NURE-cByVi3A_tz1j5_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fb/rc1KK-AtUwFmHt7fgGz2k_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/POmD_KxUje9CfQYTdvEhn_preview.glb"
    },
    "id": "medieval-stonework-vol-01-lancet-window",
    "name": "Lancet Window",
@@ -5156,8 +5156,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9101404,
-    "previewTriangles": 49997,
-    "previewSizeBytes": 1873288
+    "previewTriangles": 19999,
+    "previewSizeBytes": 726608
    },
    "quality": {},
    "license": {
@@ -5172,7 +5172,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b818/ttJJbFlLWjOsIZyUrj0tX_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/STzqihmn0RgNmWhY2RxKJ_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fb/DklGa8eSGCSmmuwkAyieV_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/LG7UvG8cRXtr53HTCQgGi_preview.glb"
    },
    "id": "medieval-stonework-vol-01-rose-window",
    "name": "Rose Window",
@@ -5202,8 +5202,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7550864,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1555252
+    "previewTriangles": 19985,
+    "previewSizeBytes": 602104
    },
    "quality": {},
    "license": {
@@ -5218,7 +5218,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b818/9tHIPMsBhNsLG75H1KLG0_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/2EEwrBuwX7qFdW2l3Jg-c_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fb/OwVAjhtTABnAS22X3WbRg_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/pBHbuJCiOaYKti2X_9bIT_preview.glb"
    },
    "id": "medieval-stonework-vol-01-column",
    "name": "Stone Column",
@@ -5248,8 +5248,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7874352,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1585792
+    "previewTriangles": 19988,
+    "previewSizeBytes": 619420
    },
    "quality": {},
    "license": {
@@ -5264,7 +5264,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b81a/jk3GAWhVGz12TJlCuOyte_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/kTqJM-8toPy2b8BDtOy2o_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fb/FQYbjsLE6Fcu7TfZIUQTp_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/T_keBQu9u-KCBRuqWnStu_preview.glb"
    },
    "id": "medieval-stonework-vol-01-pointed-arch",
    "name": "Pointed Arch",
@@ -5294,8 +5294,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 8223844,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1679960
+    "previewTriangles": 19996,
+    "previewSizeBytes": 648228
    },
    "quality": {},
    "license": {
@@ -5310,7 +5310,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b81b/jW0wDyEUiADtQBEWtuEd5_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/iAlHhneSBYTZW4nz-BtP0_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fb/qnJW7h7oRMm7eoqTejr_b_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/DFS6yKBok9q5sQuunahy3_preview.glb"
    },
    "id": "medieval-stonework-vol-01-stair-flight",
    "name": "Stone Stair Flight",
@@ -5340,8 +5340,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 8169516,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1611012
+    "previewTriangles": 19995,
+    "previewSizeBytes": 620752
    },
    "quality": {},
    "license": {
@@ -5356,7 +5356,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b81c/TtrXw02s_1-tiFBBcIHWK_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/TCZV1wDSCEbNSnZvLDsBR_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fb/DAnJYSgI5uwynJEA7LS2h_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/9LEZpMrEp8LDSWLT9jv2s_preview.glb"
    },
    "id": "medieval-stonework-vol-01-wall-segment",
    "name": "Ashlar Wall Segment",
@@ -5386,8 +5386,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8355988,
-    "previewTriangles": 49993,
-    "previewSizeBytes": 1710080
+    "previewTriangles": 19994,
+    "previewSizeBytes": 638156
    },
    "quality": {},
    "license": {
@@ -5402,7 +5402,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b81d/DOzTk98eW9Erg-tlFOebW_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/4ISH1V81hGFkk9dOm160n_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fb/x-43MFSdUNNinpfiyJIem_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/b7R7k2r0dY2xMOoFbxdlD_preview.glb"
    },
    "id": "medieval-stonework-vol-01-buttress",
    "name": "Stepped Buttress",
@@ -5432,8 +5432,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8649676,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1793936
+    "previewTriangles": 20000,
+    "previewSizeBytes": 701384
    },
    "quality": {},
    "license": {
@@ -5448,7 +5448,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b81e/ecQTK5O_jY2_sW5poussJ_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/oFKO3DnS_-OTNcggSEXM9_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/orwUeX-PjUd7Kc9NDcGGO_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/8MgnLqAS3HZJbsuQEKaDP_preview.glb"
    },
    "id": "medieval-stonework-vol-01-battlement",
    "name": "Battlement Segment",
@@ -5478,8 +5478,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8575140,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1798980
+    "previewTriangles": 19999,
+    "previewSizeBytes": 714280
    },
    "quality": {},
    "license": {
@@ -5494,7 +5494,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b81e/RUk4Oi1wkPpjPVc-3njW2_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/NceNKVf9eqKOGoFr_YG0D_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/gnOVJIpHr7oGPWjcdLjsB_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/5i8FZ3_ekoewQkobPXrBE_preview.glb"
    },
    "id": "medieval-stonework-vol-01-portcullis-gate",
    "name": "Portcullis Gate",
@@ -5524,8 +5524,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 8241292,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1723376
+    "previewTriangles": 19995,
+    "previewSizeBytes": 653240
    },
    "quality": {},
    "license": {
@@ -5540,7 +5540,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b81f/XWloD5JpALlZ_2SWuHPda_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/XDO79_5Yh9LVsxUDA2EWK_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/k8PrnledWbgN9PGhg4NRY_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/s6vSf-pR9_AWO86q-3sDZ_preview.glb"
    },
    "id": "medieval-stonework-vol-01-fireplace",
    "name": "Great Hall Fireplace",
@@ -5570,8 +5570,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8519220,
-    "previewTriangles": 49996,
-    "previewSizeBytes": 1804764
+    "previewTriangles": 20000,
+    "previewSizeBytes": 698324
    },
    "quality": {},
    "license": {
@@ -5586,7 +5586,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b821/QqGH8Sv5vtrG2S345SdEv_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/4dZYwg0Wnkzl0ppR2pt6D_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/_ZcGHtHfwbYGqgTU9uxFd_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/OcCpW8x5J56LWeyPM1qWi_preview.glb"
    },
    "id": "medieval-stonework-vol-01-well",
    "name": "Stone Well",
@@ -5616,8 +5616,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8518284,
-    "previewTriangles": 49998,
-    "previewSizeBytes": 1686092
+    "previewTriangles": 20000,
+    "previewSizeBytes": 625132
    },
    "quality": {},
    "license": {
@@ -5632,7 +5632,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b823/yT1n8g6zy7ovrNyVGq0n9_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/-mh281V0pphUfvfriV3oS_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/zroGfCDJTj9iFJIv0Sjuc_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/3neVsUp_zGg7Lmnf2yxHJ_preview.glb"
    },
    "id": "forest-floor-vol-01-mossy-boulder",
    "name": "Mossy Boulder",
@@ -5662,8 +5662,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8428688,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1682184
+    "previewTriangles": 20000,
+    "previewSizeBytes": 618980
    },
    "quality": {},
    "license": {
@@ -5678,7 +5678,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b823/bGhS8Hg6T6qauGzzgQfbs_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/3qhnFsDoaN9wUCVPjdrvH_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/5o7_TfPMDi1PR5t0X8loJ_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/hOwcG9XeaTPhLHhJ6_a9z_preview.glb"
    },
    "id": "forest-floor-vol-01-split-rock",
    "name": "Split Rock",
@@ -5708,8 +5708,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7918100,
-    "previewTriangles": 49998,
-    "previewSizeBytes": 1631776
+    "previewTriangles": 19998,
+    "previewSizeBytes": 604400
    },
    "quality": {},
    "license": {
@@ -5724,7 +5724,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b824/vMJJuaDYd1VZ6MYTSi9D__web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/vwJBaSLyDMbiGAvr6E4-L_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/teIM4HEbWa7WBZpRT0h0y_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/_CRgewMDSn6xZJEjbHgOj_preview.glb"
    },
    "id": "forest-floor-vol-01-stone-slab",
    "name": "Flat Stone Slab",
@@ -5754,8 +5754,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 7681992,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1588136
+    "previewTriangles": 19983,
+    "previewSizeBytes": 566804
    },
    "quality": {},
    "license": {
@@ -5770,7 +5770,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b825/wpaSCEpS7FYaIxaFYnrK2_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/Wb9N-dsB2K3jilLfE2q1W_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/oG05WYpP9ePB8iAKBEB5S_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dc/yr41YJcqjSH8jCAFjryW3_preview.glb"
    },
    "id": "forest-floor-vol-01-cairn",
    "name": "Stone Cairn",
@@ -5800,8 +5800,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 12038156,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 2656256
+    "previewTriangles": 19999,
+    "previewSizeBytes": 822308
    },
    "quality": {},
    "license": {
@@ -5816,7 +5816,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b826/OJN6t8cUXIc-610ZSCvuv_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/U-L4RSelEWzXc-65cO5S__og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/mQF13Ai5z7L3n48b2Nrq4_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/a3OtZfioYiXwC7hJ1UgLG_preview.glb"
    },
    "id": "forest-floor-vol-01-tree-stump",
    "name": "Tree Stump",
@@ -5846,8 +5846,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9287144,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1994968
+    "previewTriangles": 20000,
+    "previewSizeBytes": 765528
    },
    "quality": {},
    "license": {
@@ -5862,7 +5862,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b828/0DuDsZLhdlAI_E_-9_uDF_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/okbS2OJmdWg6Eu30FpAk0_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/qmfHW_FsMkq3Kcfk2Qadm_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/VYKdY92tstn6FEDfOWSWb_preview.glb"
    },
    "id": "forest-floor-vol-01-fallen-log",
    "name": "Fallen Log",
@@ -5892,8 +5892,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 10636848,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 2437656
+    "previewTriangles": 19996,
+    "previewSizeBytes": 783792
    },
    "quality": {},
    "license": {
@@ -5908,7 +5908,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b82a/zLCetkR7Ri0lajsOGZNJF_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/7TiHaBkc0R1xp2p2MLas1_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/2wvIWTbOea-DL85uoU6P4_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/y-c5evIL6BUUI7U-P4Ivp_preview.glb"
    },
    "id": "forest-floor-vol-01-hollow-log",
    "name": "Hollow Log",
@@ -5938,8 +5938,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8729096,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1805284
+    "previewTriangles": 19999,
+    "previewSizeBytes": 711552
    },
    "quality": {},
    "license": {
@@ -5954,7 +5954,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b82b/Tkl3uVYgTQQrE2fzyJt3E_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/vFEZJFxNTDc2kVzRb-6yM_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/NE_G36lt-oltHC5RWI9vm_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/2XqCpusRsCiR6cBIacN9J_preview.glb"
    },
    "id": "forest-floor-vol-01-root-tangle",
    "name": "Uprooted Root Plate",
@@ -5984,8 +5984,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8484692,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1823956
+    "previewTriangles": 20000,
+    "previewSizeBytes": 716068
    },
    "quality": {},
    "license": {
@@ -6000,7 +6000,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b82b/PjVrbGcwtSJVN94KWvbLN_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/voPNGafiFFpg0Ee0tO6kb_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/RzRqcBzjBul8cwOyii9cR_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/JgXxKFeBqkHrB-cJpEOr9_preview.glb"
    },
    "id": "forest-floor-vol-01-snag",
    "name": "Dead Tree Snag",
@@ -6030,8 +6030,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8833692,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1889552
+    "previewTriangles": 20000,
+    "previewSizeBytes": 732920
    },
    "quality": {},
    "license": {
@@ -6046,7 +6046,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b82c/n6NaP--V6QAAHd_YjY_nn_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/cpAHNwg3TS-UwtL_mOxZL_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/ubhHBJXNNfrvhfQ3bgGuH_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/-uDz8knInvN7ObF0KFXLa_preview.glb"
    },
    "id": "forest-floor-vol-01-mushroom-cluster",
    "name": "Fly Agaric Cluster",
@@ -6076,8 +6076,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9126828,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1975788
+    "previewTriangles": 20000,
+    "previewSizeBytes": 721244
    },
    "quality": {},
    "license": {
@@ -6092,7 +6092,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b82d/cc4eSxpNimisKSSzQ6SWk_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/QNiKj48P5QVzIuh_XWJml_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/iSsn7WRZ-HvgJjXDuCriG_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/bbj0ydlwV24jhD51flbAJ_preview.glb"
    },
    "id": "forest-floor-vol-01-fern",
    "name": "Forest Fern",
@@ -6122,8 +6122,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8197868,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1765528
+    "previewTriangles": 20000,
+    "previewSizeBytes": 662284
    },
    "quality": {},
    "license": {
@@ -6138,7 +6138,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b82e/IAasxmywahcF5iY_CnUbk_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/tjQU-Pcnd--nkZqeVTKRB_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/caDkNzQJ9uw0RdcFWeUJR_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/2pgNJXNlJ444A5VHmPgDG_preview.glb"
    },
    "id": "forest-floor-vol-01-dead-branch",
    "name": "Dead Branch",
@@ -6168,8 +6168,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8499448,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1725060
+    "previewTriangles": 19985,
+    "previewSizeBytes": 630464
    },
    "quality": {},
    "license": {
@@ -6184,7 +6184,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b82f/YB4IjcpYjBqi0UelHHeV4_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/FNSeH0eIduAEO4qLiIjLX_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/1QIaYx0du24J4yI8K3Dml_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/nDjsCmjPcIwSNG33AFCvT_preview.glb"
    },
    "id": "workshop-and-lab-vol-01-workbench",
    "name": "Carpenter's Workbench",
@@ -6214,8 +6214,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7431036,
-    "previewTriangles": 49996,
-    "previewSizeBytes": 1618752
+    "previewTriangles": 19978,
+    "previewSizeBytes": 610904
    },
    "quality": {},
    "license": {
@@ -6230,7 +6230,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b831/E7wOSS_TsCbB6NdhCj-v8_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/H8Isw5fwm6FPv8DaIYJzs_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/dQjpvhWQW1bJLd_qWM8hj_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/0kMj-TQkaj_OqE6I8Dapm_preview.glb"
    },
    "id": "workshop-and-lab-vol-01-stool",
    "name": "Workshop Stool",
@@ -6260,8 +6260,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7137868,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1518648
+    "previewTriangles": 19998,
+    "previewSizeBytes": 612480
    },
    "quality": {},
    "license": {
@@ -6276,7 +6276,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b833/fvs2BNfwY0v2LAPXl2zZq_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/B6HKT4n1c7u0RgyQsWegh_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/ndFzkDDm5dKMrOTfq1z3D_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/qLLOSTPLVFgFNwR3ykCDz_preview.glb"
    },
    "id": "workshop-and-lab-vol-01-tool-cabinet",
    "name": "Tool Cabinet",
@@ -6306,8 +6306,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8257216,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1680620
+    "previewTriangles": 19994,
+    "previewSizeBytes": 625288
    },
    "quality": {},
    "license": {
@@ -6322,7 +6322,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b834/aZ3TfTDtKWsxgEziNYshP_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/lH5UNoGc-CDTx7PMikS16_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/bHIT_MvkR2BepO52N8JES_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/hupLk5Pyzx7qlYwYhP7wb_preview.glb"
    },
    "id": "workshop-and-lab-vol-01-anvil",
    "name": "Blacksmith's Anvil",
@@ -6352,8 +6352,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7719476,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1685388
+    "previewTriangles": 19998,
+    "previewSizeBytes": 663452
    },
    "quality": {},
    "license": {
@@ -6368,7 +6368,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b835/IIqaucquiKaV3JsoIe8A1_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a4/NPUxKzLzu0sgQKuV1QGBE_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/qXajMaal5QWMTIVmsW34D_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/2xyC-QeL51t9ahpm5Y_kn_preview.glb"
    },
    "id": "workshop-and-lab-vol-01-drill-press",
    "name": "Pillar Drill",
@@ -6398,8 +6398,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8188968,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1705492
+    "previewTriangles": 19999,
+    "previewSizeBytes": 650200
    },
    "quality": {},
    "license": {
@@ -6414,7 +6414,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b836/G-7YbI8AK3Z1vjdTQq-d0_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/M1fWMmAReHCMJ-HRQ7RPb_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fc/wgaFzqBGJe6M8WtdPm1cc_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/ZBIQpQU4jp7a2qRLCkXJD_preview.glb"
    },
    "id": "workshop-and-lab-vol-01-bench-grinder",
    "name": "Bench Grinder",
@@ -6444,8 +6444,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7986344,
-    "previewTriangles": 49997,
-    "previewSizeBytes": 1628540
+    "previewTriangles": 20000,
+    "previewSizeBytes": 610928
    },
    "quality": {},
    "license": {
@@ -6460,7 +6460,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b836/xHGgMSH__w9nvJcrxD9XR_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/4kTRdtyz9mFmXnwLzOBjC_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fd/5ZvCUuF5YQ1fCV2TL_c2f_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/5Wl0tA5sxMYn5JGqjt68__preview.glb"
    },
    "id": "workshop-and-lab-vol-01-bench-vise",
    "name": "Bench Vise",
@@ -6490,8 +6490,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7951084,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1663296
+    "previewTriangles": 19995,
+    "previewSizeBytes": 618600
    },
    "quality": {},
    "license": {
@@ -6506,7 +6506,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b837/L7oMrrL0TPQXDT7eQnRj2_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/m_cvtBaJH3MjLIpmMcq1j_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fd/PDlM2S-Wfuhn05qbh6v16_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/N9fU91lr6YWLK8OiOkYQ0_preview.glb"
    },
    "id": "workshop-and-lab-vol-01-toolbox",
    "name": "Steel Toolbox",
@@ -6536,8 +6536,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8557316,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1814892
+    "previewTriangles": 19999,
+    "previewSizeBytes": 698108
    },
    "quality": {},
    "license": {
@@ -6552,7 +6552,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b838/avEP71AqY16kUyqS_ndHI_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/-n1nScgkVVceq-8s9i0ev_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fd/dD1qv8lw0nb-gvNr6U878_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/4Y5Mbp5ZelEM0vuahnBM6_preview.glb"
    },
    "id": "workshop-and-lab-vol-01-microscope",
    "name": "Brass Microscope",
@@ -6582,8 +6582,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7922448,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1776044
+    "previewTriangles": 19995,
+    "previewSizeBytes": 659316
    },
    "quality": {},
    "license": {
@@ -6598,7 +6598,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b83a/Yxbll2dqM8acU0OwQ_Pq8_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/ja9GdcrzMy1nyPGafTOC3_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fd/5QJKZvUqULQy-k_1iGTjV_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/7KixU6ZKFIVrYyj3mqMh2_preview.glb"
    },
    "id": "workshop-and-lab-vol-01-balance-scale",
    "name": "Laboratory Balance",
@@ -6628,8 +6628,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8121412,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1650508
+    "previewTriangles": 19996,
+    "previewSizeBytes": 635076
    },
    "quality": {},
    "license": {
@@ -6644,7 +6644,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b83b/QrEh_MM9GbJ48ZSym1VGE_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/ctaiGan-TAw9pWpsbrRj6_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fd/F88NzJSC10p79oTSCUPsl_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/9ddACxUmk8ckMHGwjAuge_preview.glb"
    },
    "id": "workshop-and-lab-vol-01-oscilloscope",
    "name": "Vintage Oscilloscope",
@@ -6674,8 +6674,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 7768144,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1641828
+    "previewTriangles": 19999,
+    "previewSizeBytes": 639960
    },
    "quality": {},
    "license": {
@@ -6690,7 +6690,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b83c/Kyg9AMjsU8WzpSXWgYrv4_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/s2NWaLlDLBmLwPAXuCUlq_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fd/LMxwXrvfBqRxeN2X8VHqr_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/65Fntraym0JDH5rEuB81n_preview.glb"
    },
    "id": "workshop-and-lab-vol-01-oil-lantern",
    "name": "Oil Lantern",
@@ -6720,8 +6720,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 8692028,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1788292
+    "previewTriangles": 19997,
+    "previewSizeBytes": 645932
    },
    "quality": {},
    "license": {
@@ -6736,7 +6736,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b83d/25XeNHv_Z6GTW4Lz6dX6K_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/wGEXPyS2WZed-RadGvrG5_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fd/WUobfzQom2t2QJ6ewEWHH_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/uu6szwtGJlUvscQbc10l6_preview.glb"
    },
    "id": "character-gear-vol-01-great-helm",
    "name": "Great Helm",
@@ -6766,8 +6766,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 8176396,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1625712
+    "previewTriangles": 19988,
+    "previewSizeBytes": 596012
    },
    "quality": {},
    "license": {
@@ -6782,7 +6782,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b83e/BqEdIDP_Y_F_phFSmWMnw_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/22q85s1KjpZXNwynTdC1O_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fd/qTnnXd1j3jSXJivncSnvS_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/LLCR_SzdJeA1OGW3j4l9Q_preview.glb"
    },
    "id": "character-gear-vol-01-sallet",
    "name": "Sallet Helmet",
@@ -6812,8 +6812,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 8349892,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1642176
+    "previewTriangles": 19998,
+    "previewSizeBytes": 599240
    },
    "quality": {},
    "license": {
@@ -6828,7 +6828,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b83f/7I8mP7vJt7yqxHykGRg0l_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/Imf3XNQuzLFfqZfWLa_Kx_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fd/lU88w_4EBnRj6idpE-4Fz_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/9HF0WBWIXqkwCjFu022_Y_preview.glb"
    },
    "id": "character-gear-vol-01-breastplate",
    "name": "Breastplate",
@@ -6858,8 +6858,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 7979732,
-    "previewTriangles": 49998,
-    "previewSizeBytes": 1692540
+    "previewTriangles": 19993,
+    "previewSizeBytes": 627388
    },
    "quality": {},
    "license": {
@@ -6874,7 +6874,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b840/XbZI7TTMPi2pyvJtao5av_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/VTPA9NNESJIE8omXZ8ciV_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fd/1TCA6M6r4ZGd_5ZILQ1mp_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/nKlgJQ84Tog_0IcnEUYpW_preview.glb"
    },
    "id": "character-gear-vol-01-pauldron",
    "name": "Pauldron",
@@ -6904,8 +6904,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8499492,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1662712
+    "previewTriangles": 20000,
+    "previewSizeBytes": 624732
    },
    "quality": {},
    "license": {
@@ -6920,7 +6920,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b841/wffXWCs_PQ4PtuFV0ERqu_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/6T8lh5P-gdnVX1TuXZzHq_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fd/xZ5Co_ujAgrpA2-YF6y-9_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/kJBEHTUDvGbOjITUmD-fy_preview.glb"
    },
    "id": "character-gear-vol-01-gauntlet",
    "name": "Gauntlet",
@@ -6950,8 +6950,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8245760,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1654964
+    "previewTriangles": 20000,
+    "previewSizeBytes": 615300
    },
    "quality": {},
    "license": {
@@ -6966,7 +6966,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b842/sE6xmM7zkAw_3_gQPwRGc_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/zeIQvc7fllC0W9ajIN6oF_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fd/I7e2foL0unYkT7eKeFhVR_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/90YMVbK3280N-XmzGMIm1_preview.glb"
    },
    "id": "character-gear-vol-01-sabaton",
    "name": "Armoured Boot",
@@ -6996,8 +6996,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8838596,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1760520
+    "previewTriangles": 19997,
+    "previewSizeBytes": 666800
    },
    "quality": {},
    "license": {
@@ -7012,7 +7012,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b842/djA35XeOyTIDq8CDh7QZE_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/wVMaON3Dx5DrOPIuKdQOH_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fd/USF74OZDzZNnvPaqvEkFl_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/ICVYkdz3JeKGZ8oz-rQiF_preview.glb"
    },
    "id": "character-gear-vol-01-round-shield",
    "name": "Round Shield",
@@ -7042,8 +7042,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 7705468,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1675300
+    "previewTriangles": 19976,
+    "previewSizeBytes": 625304
    },
    "quality": {},
    "license": {
@@ -7058,7 +7058,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b843/WB36DZ0viCD3hMxm-8x3t_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/dhkwuY4J1gWWSKuyjzqsL_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fd/ylCJK6WjUm-5crnrJXU3N_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/y-6c23zKyQCX0nhdRBVo8_preview.glb"
    },
    "id": "character-gear-vol-01-longsword",
    "name": "Longsword",
@@ -7088,8 +7088,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 7735972,
-    "previewTriangles": 49998,
-    "previewSizeBytes": 1645048
+    "previewTriangles": 19994,
+    "previewSizeBytes": 625828
    },
    "quality": {},
    "license": {
@@ -7104,7 +7104,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b844/gpaqNZu8Z9W05ktDK586K_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/7c1hqS4FpA6Ecs1P0cEMj_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fd/O1Xq_CeIFqDAYbbsBwfWk_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/_w3QGUnQze1xWKaheYzl1_preview.glb"
    },
    "id": "character-gear-vol-01-battle-axe",
    "name": "Battle Axe",
@@ -7134,8 +7134,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 7879032,
-    "previewTriangles": 49992,
-    "previewSizeBytes": 1672264
+    "previewTriangles": 19969,
+    "previewSizeBytes": 628400
    },
    "quality": {},
    "license": {
@@ -7150,7 +7150,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b846/eoiC85EIjzKOFZwfo2-XL_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/FzNe4sI7qAeJK_0Guw9KW_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fd/ia8TXkenTp2eh6cI8LjxF_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/uM4Au6EF9PfHkKrk3rtsj_preview.glb"
    },
    "id": "character-gear-vol-01-war-hammer",
    "name": "War Hammer",
@@ -7180,8 +7180,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9214216,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1756564
+    "previewTriangles": 19999,
+    "previewSizeBytes": 666608
    },
    "quality": {},
    "license": {
@@ -7196,7 +7196,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b848/ZIEzWcg_JEe87pgZprE-I_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/nsUzHsWlEk2dC4nOqojRO_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fd/Db2fQFVBlAT4_WECTCUWZ_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/9L7Jr_pNExPSzKBq8YyI5_preview.glb"
    },
    "id": "character-gear-vol-01-backpack",
    "name": "Leather Backpack",
@@ -7226,8 +7226,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8670772,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1804268
+    "previewTriangles": 20000,
+    "previewSizeBytes": 669720
    },
    "quality": {},
    "license": {
@@ -7242,7 +7242,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b849/RvOun34-ej2uhcFyU4vyZ_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/gek6XCXmbjWo5fzyJy82U_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fd/kdCyRJ6_F8eKP8gnLXzcN_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/9cEGj13peBaBuEBnVxOqW_preview.glb"
    },
    "id": "character-gear-vol-01-quiver",
    "name": "Quiver with Arrows",
@@ -7272,8 +7272,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 8246976,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1700024
+    "previewTriangles": 19998,
+    "previewSizeBytes": 697340
    },
    "quality": {},
    "license": {
@@ -7288,7 +7288,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b849/c6NhQ8wNmRHCBR1MboLRq_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/RsYZWulOWaXRD9s4HVxz7_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fd/AbwE6ZZisVyLKJ1GPWLFx_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/GvLknoC0_uBCErQ269dp5_preview.glb"
    },
    "id": "scifi-mechanical-vol-01-hull-panel",
    "name": "Hull Panel",
@@ -7318,8 +7318,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8659092,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1772392
+    "previewTriangles": 19998,
+    "previewSizeBytes": 701352
    },
    "quality": {},
    "license": {
@@ -7334,7 +7334,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b84b/qy7Ky0QmP6P9KJ3Lupztc_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/t1fqHuF-GWGcwgLGAgDbR_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fd/cm4fTeJ-f4iS9OpiJ3uEo_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/S-7Vb7w3LHw6C4_4aJVM3_preview.glb"
    },
    "id": "scifi-mechanical-vol-01-vent-panel",
    "name": "Vent Panel",
@@ -7364,8 +7364,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9675228,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 2022564
+    "previewTriangles": 20000,
+    "previewSizeBytes": 803236
    },
    "quality": {},
    "license": {
@@ -7380,7 +7380,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b84b/rv7tjqsVBIQQumxVV1ukg_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/P7SbWQhx1gtk2j2Yuz8yp_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fd/8OE9WjCURVeL2qGWx0krN_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/HIRJodS1EWTN53twO844u_preview.glb"
    },
    "id": "scifi-mechanical-vol-01-power-cell",
    "name": "Power Cell",
@@ -7410,8 +7410,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 11343572,
-    "previewTriangles": 49993,
-    "previewSizeBytes": 2516856
+    "previewTriangles": 19884,
+    "previewSizeBytes": 788124
    },
    "quality": {},
    "license": {
@@ -7426,7 +7426,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b84e/CAzwsMbjHQIm50ZnNduwV_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/Ijl0a8nWkFqDG2YUuKy2i_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fe/iw7fygiDh9aG7XIIfaKyG_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/H73mZHSoDHC3KBL-YAzy8_preview.glb"
    },
    "id": "scifi-mechanical-vol-01-reactor-core",
    "name": "Reactor Core",
@@ -7456,8 +7456,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9786092,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 2091380
+    "previewTriangles": 19999,
+    "previewSizeBytes": 797272
    },
    "quality": {},
    "license": {
@@ -7472,7 +7472,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b84e/xDpRCfCjKSGu0RP6vdQAI_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/Aw7p4AtoYEyYe1OIn8saO_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fe/Vn9U-lHdXXVLcNKNiaQaX_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/ND5HumKbadebrk0zPYeSX_preview.glb"
    },
    "id": "scifi-mechanical-vol-01-robotic-arm",
    "name": "Robotic Arm",
@@ -7502,8 +7502,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 11242880,
-    "previewTriangles": 48773,
-    "previewSizeBytes": 2467752
+    "previewTriangles": 19281,
+    "previewSizeBytes": 781420
    },
    "quality": {},
    "license": {
@@ -7518,7 +7518,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b850/oUOR7vtCfNl4TWrgRUyEz_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/I9ri1-5oOLzsrzaQkY5vr_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fe/uIoEukslRYLVG-CZ6guzZ_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/j54v1UL89wU4P02BVMIp1_preview.glb"
    },
    "id": "scifi-mechanical-vol-01-gripper",
    "name": "Robot Gripper",
@@ -7548,8 +7548,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 10774332,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 2586804
+    "previewTriangles": 20000,
+    "previewSizeBytes": 853092
    },
    "quality": {},
    "license": {
@@ -7564,7 +7564,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b852/_NC1lpkjYzt0n-ju_mQD9_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/mEvPSE047m0Nx7oEmQ1Mf_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fe/m4lyngXYnANdnZvaiLBTs_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/lwKiyrCYZ9Bieh_HCpLZL_preview.glb"
    },
    "id": "scifi-mechanical-vol-01-thruster",
    "name": "Thruster Nozzle",
@@ -7594,8 +7594,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9593060,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 2371828
+    "previewTriangles": 20000,
+    "previewSizeBytes": 762084
    },
    "quality": {},
    "license": {
@@ -7610,7 +7610,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b852/thtETszXfkfuQ0deKblIR_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/eCIh4ZK5CA-H_w-v-nYl8_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fe/5H4WVaagEYZxI1ksIkOrW_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/cxImhLbWh2QXlXI6hsG3E_preview.glb"
    },
    "id": "scifi-mechanical-vol-01-sensor-dish",
    "name": "Sensor Dish",
@@ -7640,8 +7640,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9599440,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1998868
+    "previewTriangles": 20000,
+    "previewSizeBytes": 780996
    },
    "quality": {},
    "license": {
@@ -7656,7 +7656,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b853/LF2AZflGJGyQzArzXHgv__web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/u0vhTOg0pfRfTMKWGYSDm_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fe/En9-DIVziAQ7tbEENHW1u_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/Gbahov4WXLtxNVylFrpvG_preview.glb"
    },
    "id": "scifi-mechanical-vol-01-cargo-crate",
    "name": "Cargo Crate",
@@ -7686,8 +7686,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9424876,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 2008824
+    "previewTriangles": 20000,
+    "previewSizeBytes": 784260
    },
    "quality": {},
    "license": {
@@ -7702,7 +7702,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b854/4mFRSodpT9Fr5-ODKyl6v_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/vxyuczx07Ir0d6_q0kGmr_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fe/tnAuWZcvxy24IsIVxg044_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/3z5dogaHHiIjNP3wjCp7k_preview.glb"
    },
    "id": "scifi-mechanical-vol-01-control-console",
    "name": "Control Console",
@@ -7732,8 +7732,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9503020,
-    "previewTriangles": 49998,
-    "previewSizeBytes": 2079108
+    "previewTriangles": 20000,
+    "previewSizeBytes": 800776
    },
    "quality": {},
    "license": {
@@ -7748,7 +7748,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b855/4b8m4igS9Q_LL_-SIfmr9_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/lUAP7ycswpWS41lxXaKO1_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fe/lbPh1gtrX6g2zo5L3Bwlf_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/bFQF2xx-tU1ipGwUv51fJ_preview.glb"
    },
    "id": "scifi-mechanical-vol-01-coolant-manifold",
    "name": "Coolant Manifold",
@@ -7778,8 +7778,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 10394808,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 2403620
+    "previewTriangles": 19999,
+    "previewSizeBytes": 794996
    },
    "quality": {},
    "license": {
@@ -7794,7 +7794,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b856/pIGpk1J4nIoyl2BI5-lnk_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/VubOcKEIGSfBSYv4pQO7V_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fe/csnZeq_8jXg4MIFfEKcoE_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/cWYvDfanxptxnZwxZEoCu_preview.glb"
    },
    "id": "scifi-mechanical-vol-01-hover-drone",
    "name": "Survey Drone",
@@ -7830,8 +7830,8 @@
     "webTriangles": 149999,
     "webSizeBytes": 8356488,
     "components": 1,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1692424
+    "previewTriangles": 20000,
+    "previewSizeBytes": 661680
    },
    "quality": {},
    "license": {
@@ -7846,7 +7846,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b858/KBa3VHyPBhehtMSI_zkdn_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/7o2ZO2X00Y0OII77PJ9qI_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fe/Ztv3Q4rb6_qzV-S-ixhwd_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/nnKCkkaukJXZpmeg78HX1_preview.glb"
    },
    "id": "mechanical-servo-motor-001-hunyuan",
    "name": "Industrial Servo Motor",
@@ -7882,8 +7882,8 @@
     "webTriangles": 150000,
     "webSizeBytes": 7842712,
     "components": 3,
-    "previewTriangles": 49994,
-    "previewSizeBytes": 1609308
+    "previewTriangles": 19998,
+    "previewSizeBytes": 614628
    },
    "quality": {},
    "license": {
@@ -7898,7 +7898,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b858/HTP-FOa71K6UkQKD73p6j_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/H_75AOACh5QODbPnShLQ3_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fe/ExpDHm4rGLYfb-PRZExLb_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/QhkmzXltzIjhK-I08RwPy_preview.glb"
    },
    "id": "mechanical-compact-turbine-001-hunyuan",
    "name": "Compact Mechanical Turbine",
@@ -7929,8 +7929,8 @@
     "webTriangles": 150000,
     "webSizeBytes": 7310576,
     "components": 1,
-    "previewTriangles": 49996,
-    "previewSizeBytes": 1582000
+    "previewTriangles": 19969,
+    "previewSizeBytes": 599952
    },
    "quality": {},
    "license": {
@@ -7945,7 +7945,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b85a/wQo6aQE1RQ0EFt8bgx_Zd_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a5/u6LGQwYegswVI_7TaDSZq_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fe/DJ2aPSwmJVndC0fhfvcWO_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/VKLUeymaahxzcBqMTp1QL_preview.glb"
    },
    "id": "mechanical-hydraulic-piston-001-hunyuan",
    "name": "Hydraulic Piston Assembly",
@@ -7982,8 +7982,8 @@
     "webTriangles": 149999,
     "webSizeBytes": 7802488,
     "components": 10,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1635688
+    "previewTriangles": 19999,
+    "previewSizeBytes": 646416
    },
    "quality": {},
    "license": {
@@ -7998,7 +7998,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b85b/rOSjyZbgdPn9-DrsVjjn9_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/DufPZXb-unptO-_XfZNLf_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fe/oQHv0er47ZvXW9Fgmt7sG_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/MrwepcSjp3YLRjeds_acL_preview.glb"
    },
    "id": "mechanical-pipe-valve-001-hunyuan",
    "name": "Industrial Pipe Valve",
@@ -8035,8 +8035,8 @@
     "webTriangles": 150000,
     "webSizeBytes": 8447388,
     "components": 7,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1710508
+    "previewTriangles": 19991,
+    "previewSizeBytes": 659756
    },
    "quality": {},
    "license": {
@@ -8051,7 +8051,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b85d/qPeJ5kFqaTf38y9lAiMaw_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/EwrJIuZ_VNWk9g7F1JUgF_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fe/vWV9qBQkSgloBSuzW0sP6_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/Mk5ylKBIvK-HsYlihiK3c_preview.glb"
    },
    "id": "mechanical-rotary-joint-001-hunyuan",
    "name": "Mechanical Rotary Joint",
@@ -8088,8 +8088,8 @@
     "webTriangles": 150000,
     "webSizeBytes": 8300312,
     "components": 9,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1674412
+    "previewTriangles": 19990,
+    "previewSizeBytes": 647664
    },
    "quality": {},
    "license": {
@@ -8104,7 +8104,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b85d/BTTNDZ-tf2SJg8X3WGYJK_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/N5QLi2DQLS8ylNm2OxgVk_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fe/6Qo5c-DSpopO_K-yDM0iV_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/c-I9FOqpFCxqxMn1N72uV_preview.glb"
    },
    "id": "mechanical-axial-fan-unit-001-hunyuan",
    "name": "Heavy-Duty Ventilation Fan Unit",
@@ -8141,8 +8141,8 @@
     "webTriangles": 150000,
     "webSizeBytes": 8223104,
     "components": 2,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1655840
+    "previewTriangles": 19995,
+    "previewSizeBytes": 637384
    },
    "quality": {},
    "license": {
@@ -8157,7 +8157,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b85e/X9U61s8J6k26W3KaQQSKb_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/Myf49mnia-gbJZ_7CnMcl_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fe/5mWwb5p7PQ80PQgTV3uGN_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/65nQGqz8qSjgU5VwnivfO_preview.glb"
    },
    "id": "mechanical-gear-housing-001-hunyuan",
    "name": "Industrial Gear Housing",
@@ -8194,8 +8194,8 @@
     "webTriangles": 150000,
     "webSizeBytes": 9164108,
     "components": 24,
-    "previewTriangles": 49998,
-    "previewSizeBytes": 1846284
+    "previewTriangles": 20000,
+    "previewSizeBytes": 721556
    },
    "quality": {},
    "license": {
@@ -8210,7 +8210,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b85e/6szxTkNQ5IJK4TIgPTqwa_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/Vi2pZJxWtjyF0L9H-Ffd1_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fe/d_G-UI1M3ogfdtoQtASDg_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/TFk-e4leb2I8VYilMW225_preview.glb"
    },
    "id": "mechanical-shaft-coupling-001-hunyuan",
    "name": "Mechanical Coupling Connector",
@@ -8247,8 +8247,8 @@
     "webTriangles": 150000,
     "webSizeBytes": 8575360,
     "components": 8,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1842640
+    "previewTriangles": 19998,
+    "previewSizeBytes": 715384
    },
    "quality": {},
    "license": {
@@ -8263,7 +8263,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b85f/og9YSYAKcl0UOBbIFv8WF_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/R2PDtaosbdu6guNvmB1RB_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fe/PsxDeR5NTdagoaR6Umq40_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/JiJsqVxxxL9fgAfJO5F69_preview.glb"
    },
    "id": "mechanical-plate-heat-exchanger-001-hunyuan",
    "name": "Modular Heat Exchanger",
@@ -8300,8 +8300,8 @@
     "webTriangles": 149999,
     "webSizeBytes": 8129420,
     "components": 2,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1680084
+    "previewTriangles": 20000,
+    "previewSizeBytes": 664988
    },
    "quality": {},
    "license": {
@@ -8316,7 +8316,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b85f/ngOgcs4FHgTERwiHLjCz3_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/gwnNCsF9J94wgyv3p-hJ0_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8fe/2kct4VowD5S-C8HrAHwrw_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2dd/F9tjs5zcA-u0uLl9nZ8bb_preview.glb"
    },
    "id": "mechanical-pressure-regulator-001-hunyuan",
    "name": "Industrial Pressure Regulator",
@@ -8353,8 +8353,8 @@
     "webTriangles": 150000,
     "webSizeBytes": 7924288,
     "components": 7,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1642604
+    "previewTriangles": 19998,
+    "previewSizeBytes": 648940
    },
    "quality": {},
    "license": {
@@ -8369,7 +8369,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b862/hBgUR8MZscQxpR_3OT69n_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/CM5tPMH8QQBcWvNnTiXw0_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8ff/lAo3Rhujv9bZ8Vpnx_bcc_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/OXwz8Ib6bIlQ6r7dRRmYh_preview.glb"
    },
    "id": "mechanical-mounting-bracket-001-hunyuan",
    "name": "Reinforced Mounting Bracket",
@@ -8406,8 +8406,8 @@
     "webTriangles": 150000,
     "webSizeBytes": 7235316,
     "components": 1,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1514120
+    "previewTriangles": 19983,
+    "previewSizeBytes": 600280
    },
    "quality": {},
    "license": {
@@ -8422,7 +8422,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b863/g6sQMmPpoI6ZSSn-2g1tZ_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/jCGeY_-65_QbT8Mi-lTfE_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8ff/_LlHr32wZbbpIVvRDguDK_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/u4cODvcAVweVjzZxtkZUI_preview.glb"
    },
    "id": "mechanical-linear-actuator-001-hunyuan",
    "name": "Futuristic Industrial Actuator",
@@ -8453,8 +8453,8 @@
     "webTriangles": 150000,
     "webSizeBytes": 7841648,
     "components": 4,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1622832
+    "previewTriangles": 19992,
+    "previewSizeBytes": 641956
    },
    "quality": {},
    "license": {
@@ -8469,7 +8469,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b864/JDaG0XAiXNNCdGOS1RugQ_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/i1yPSuOLXATK32KM6zmWK_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8ff/rW-ehF_yY2J9FMmcgTzta_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/ys2Mr4NZsoPYDN5IEJHOx_preview.glb"
    },
    "id": "industrial-centrifugal-pump-001-hunyuan",
    "name": "Centrifugal Pump",
@@ -8506,8 +8506,8 @@
     "webTriangles": 149999,
     "webSizeBytes": 7214004,
     "components": 5,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1508832
+    "previewTriangles": 19998,
+    "previewSizeBytes": 596488
    },
    "quality": {},
    "license": {
@@ -8522,7 +8522,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b865/l3yIs3geal66ewDEDFfxb_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/sgEjGd2TwLNkAZb6caQyL_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8ff/elmvkN8q5KT_qwTYyCerS_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/OCGh7AEmj7yaartyBG0tB_preview.glb"
    },
    "id": "industrial-pressure-vessel-001-hunyuan",
    "name": "Vertical Pressure Vessel",
@@ -8559,8 +8559,8 @@
     "webTriangles": 150000,
     "webSizeBytes": 8130172,
     "components": 1,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1630888
+    "previewTriangles": 20000,
+    "previewSizeBytes": 626904
    },
    "quality": {},
    "license": {
@@ -8575,7 +8575,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b866/7wQuF-j1e76pA6OwoKMjN_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/ep3Qmfk61SQovEepkI56B_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8ff/uu7VT7SKZLLSZXW8j-lda_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/f4oYgm8MJvnAKfzHzwoxj_preview.glb"
    },
    "id": "industrial-shell-tube-exchanger-001-hunyuan",
    "name": "Shell and Tube Heat Exchanger",
@@ -8612,8 +8612,8 @@
     "webTriangles": 149999,
     "webSizeBytes": 6510024,
     "components": 1,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1456160
+    "previewTriangles": 19975,
+    "previewSizeBytes": 581900
    },
    "quality": {},
    "license": {
@@ -8628,7 +8628,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b866/7hEqVkUXcAorWANvpqXdL_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/zMUNzaVOK3xo-oaqNCxjI_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8ff/kC0rK9PSF2BLhRoxP1ixk_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/8bgAGgip21CjBs8UIbyX-_preview.glb"
    },
    "id": "industrial-control-cabinet-001-hunyuan",
    "name": "Electrical Control Cabinet",
@@ -8665,8 +8665,8 @@
     "webTriangles": 149999,
     "webSizeBytes": 7778616,
     "components": 1,
-    "previewTriangles": 49998,
-    "previewSizeBytes": 1629192
+    "previewTriangles": 19983,
+    "previewSizeBytes": 620800
    },
    "quality": {},
    "license": {
@@ -8681,7 +8681,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b867/_KRpFtrFOY0DuhrhkktNd_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/jLbloG-St1CiZFaWojspC_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8ff/5ByQuAgREylgmitoo58cx_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/1kc0w1qILiek6Nfm4pFhB_preview.glb"
    },
    "id": "industrial-basket-strainer-001-hunyuan",
    "name": "Basket Strainer",
@@ -8718,8 +8718,8 @@
     "webTriangles": 150000,
     "webSizeBytes": 7897580,
     "components": 8,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1577768
+    "previewTriangles": 19999,
+    "previewSizeBytes": 615564
    },
    "quality": {},
    "license": {
@@ -8734,7 +8734,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b868/NCiqZ-1GsDT3caDMpsfym_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/qaC7rZliXH2VC4KAAXtLg_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8ff/zws1qFBvwW8p3l4zEiN0K_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/A9M4d3bUS3_okzNP03XLA_preview.glb"
    },
    "id": "industrial-maintenance-platform-001-hunyuan",
    "name": "Maintenance Step Platform",
@@ -8771,8 +8771,8 @@
     "webTriangles": 150000,
     "webSizeBytes": 6677944,
     "components": 4,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1458820
+    "previewTriangles": 19945,
+    "previewSizeBytes": 570004
    },
    "quality": {},
    "license": {
@@ -8787,7 +8787,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b86b/MaaUspzUwz5udo2vQsb4G_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/PriSmFAZ7ZqDOFJOJ5fjz_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8ff/Nrd5BpJolHK4gA14L2ld1_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/3BllPSeCuUj8akEQwpK-M_preview.glb"
    },
    "id": "industrial-workbench-001-hunyuan",
    "name": "Steel Workbench",
@@ -8824,8 +8824,8 @@
     "webTriangles": 150000,
     "webSizeBytes": 7064192,
     "components": 10,
-    "previewTriangles": 49972,
-    "previewSizeBytes": 1540440
+    "previewTriangles": 19892,
+    "previewSizeBytes": 599876
    },
    "quality": {},
    "license": {
@@ -8840,7 +8840,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b86b/Mgz6ho6uvKGqt9x3fkblV_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/cQAb7b_82jFN81e7DrWOT_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8ff/R8bby0U54ffuZGfCwYo_X_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/7kXzBByrMmd4F3zpjYHPn_preview.glb"
    },
    "id": "industrial-pipe-elbow-001-hunyuan",
    "name": "Flanged Pipe Elbow",
@@ -8871,8 +8871,8 @@
     "webTriangles": 150000,
     "webSizeBytes": 9042460,
     "components": 8,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1895180
+    "previewTriangles": 19999,
+    "previewSizeBytes": 721108
    },
    "quality": {},
    "license": {
@@ -8887,7 +8887,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b86c/NJAMoB44yP2RSIC2BEUTk_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/mLjjeQVuMhmW2P-WcQh3U_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8ff/JjLp-VuQbu54Ecv2w0QvO_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/zBrS7_of1P7tgiRy-KHUW_preview.glb"
    },
    "id": "industrial-pipe-tee-001-hunyuan",
    "name": "Flanged Pipe Tee",
@@ -8918,8 +8918,8 @@
     "webTriangles": 149999,
     "webSizeBytes": 8663012,
     "components": 1,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1774848
+    "previewTriangles": 19999,
+    "previewSizeBytes": 671940
    },
    "quality": {},
    "license": {
@@ -8934,7 +8934,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b86d/UgJpdDZ_wNRKvZgboMNCG_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/wgr5VGTFjVnhP1yWtrYGQ_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8ff/nRHVMgHsleax_uKZMbH7m_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/E24IOzdrJGX3RfsTmZnpb_preview.glb"
    },
    "id": "industrial-expansion-joint-001-hunyuan",
    "name": "Bellows Expansion Joint",
@@ -8971,8 +8971,8 @@
     "webTriangles": 150000,
     "webSizeBytes": 5469568,
     "components": 1,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1169068
+    "previewTriangles": 19970,
+    "previewSizeBytes": 509512
    },
    "quality": {},
    "license": {
@@ -8987,7 +8987,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b86e/_xTL8Or9a5D5JdLCiOd_j_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/ahyahYM9jCHSROxqlDKAe_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8ff/L2l6-0Eb38chpWU65sHUp_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/Xhx-0B8w3U0lSW-IWPn1j_preview.glb"
    },
    "id": "industrial-steel-drum-001-hunyuan",
    "name": "Steel Drum",
@@ -9024,8 +9024,8 @@
     "webTriangles": 150000,
     "webSizeBytes": 8203120,
     "components": 1,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1616556
+    "previewTriangles": 19998,
+    "previewSizeBytes": 638204
    },
    "quality": {},
    "license": {
@@ -9040,7 +9040,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b86e/doUiSF6xP45imy1u7oDCI_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/guGM_rblIaMq-7gyNsMJM_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8ff/QFbCTC-vyWRlLbeS1VKIS_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/4kiJEAc0PKZZ367UqcSII_preview.glb"
    },
    "id": "industrial-bulkhead-lamp-001-hunyuan",
    "name": "Caged Bulkhead Lamp",
@@ -9077,8 +9077,8 @@
     "webTriangles": 150000,
     "webSizeBytes": 8541640,
     "components": 6,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1810652
+    "previewTriangles": 19997,
+    "previewSizeBytes": 687124
    },
    "quality": {},
    "license": {
@@ -9093,7 +9093,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b86f/45BpJfPhYg68_IUXLGNva_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/3M_w99GpFsYlKw_vVjSiW_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8ff/WmUTFQU7_e4rXfjMLAq77_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/ykQ4WQ3gSnaOi2dOCOO1p_preview.glb"
    },
    "id": "industrial-junction-box-001-hunyuan",
    "name": "Wall Junction Box",
@@ -9130,8 +9130,8 @@
     "webTriangles": 149999,
     "webSizeBytes": 7516012,
     "components": 1,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1549916
+    "previewTriangles": 19994,
+    "previewSizeBytes": 608568
    },
    "quality": {},
    "license": {
@@ -9146,7 +9146,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b870/NiMmd8b4L1F-gJ3CgF1Uk_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/FCvq2VgSmo65R0-sdjIUu_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8ff/aA-TVS6SxxDTVFpUFQSFq_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/zthQSL1jYiXsKp5QvjdYb_preview.glb"
    },
    "id": "industrial-tool-trolley-001-hunyuan",
    "name": "Tool Trolley",
@@ -9189,8 +9189,8 @@
     "scaleBasis": "provider-estimated",
     "components": 1,
     "watertight": true,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1205688
+    "previewTriangles": 19986,
+    "previewSizeBytes": 485768
    },
    "quality": {
     "technical": {
@@ -9257,7 +9257,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/fLWPURuEs9adXXVBONUAh_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8ff/PTZw0vU7bg-OBLwP2qWmb_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/rp_JbAqUST-sjPZ_rVYQY_preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -9295,8 +9295,8 @@
     "scaleBasis": "provider-estimated",
     "components": 1,
     "watertight": true,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1219732
+    "previewTriangles": 19986,
+    "previewSizeBytes": 488840
    },
    "quality": {
     "technical": {
@@ -9363,7 +9363,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/mOSFm3h_2pK_eLVQcDUMh_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8ff/WBIPxv6okwx-f2etokEjs_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/nQN23VU-XRk5azAQi9Bw1_preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -9388,8 +9388,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 5700156,
-    "previewTriangles": 49998,
-    "previewSizeBytes": 1055720
+    "previewTriangles": 19995,
+    "previewSizeBytes": 451268
    },
    "quality": {},
    "license": {
@@ -9405,7 +9405,7 @@
     "model": "https://v3b.fal.media/files/b/0ab5b873/ebGQf-spAIgwKPI3tkErz_web.glb",
     "views": [],
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/Z5RJ7kwuI5AFa7VhGRtcd_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8ff/cZnEUzWkHHlT0Lvl0jx8-_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/wg02HCdKpqQS4AY4bcsP2_preview.glb"
    },
    "id": "mechanical-hydraulic-piston-001",
    "name": "Hydraulic Piston Assembly",
@@ -9449,8 +9449,8 @@
     "scaleBasis": "provider-estimated",
     "components": 1,
     "watertight": true,
-    "previewTriangles": 49989,
-    "previewSizeBytes": 1205704
+    "previewTriangles": 19992,
+    "previewSizeBytes": 476812
    },
    "quality": {
     "technical": {
@@ -9516,7 +9516,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/j6dLWBHsKlbxFsvA2aUZn_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8ff/tRf3W4ah4OA0l7xgvkG1X_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/dxa6IwADhLuvareXNyku9_preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -9555,8 +9555,8 @@
     "scaleBasis": "provider-estimated",
     "components": 1,
     "watertight": true,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1332716
+    "previewTriangles": 19993,
+    "previewSizeBytes": 485284
    },
    "quality": {
     "technical": {
@@ -9622,7 +9622,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/DHYtA0HqQzJHQN7845mHp_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c8ff/KjscCmGzedxdewRT5m0U8_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/i7CEPFgNagEme8miqgkMH_preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -9661,8 +9661,8 @@
     "scaleBasis": "provider-estimated",
     "components": 1,
     "watertight": true,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1194012
+    "previewTriangles": 19997,
+    "previewSizeBytes": 486480
    },
    "quality": {
     "technical": {
@@ -9724,7 +9724,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/8eyWGwvzSQdGpnYdy2xEK_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/PuvCJoGVb3E4H1WVH0H7Q_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/rme0r7ehgkz5YMD5Kt06Y_preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -9763,8 +9763,8 @@
     "scaleBasis": "provider-estimated",
     "components": 1,
     "watertight": true,
-    "previewTriangles": 49994,
-    "previewSizeBytes": 1127572
+    "previewTriangles": 19991,
+    "previewSizeBytes": 454072
    },
    "quality": {
     "technical": {
@@ -9833,7 +9833,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/sUl2gZ3M47eGEVjNHVeaj_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/6WjSLwPuTd3sNQ_S9MlOe_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/ZGm86JrqzkEplIMsDxie5_preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -9872,8 +9872,8 @@
     "scaleBasis": "provider-estimated",
     "components": 1,
     "watertight": true,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1322892
+    "previewTriangles": 19979,
+    "previewSizeBytes": 527932
    },
    "quality": {
     "technical": {
@@ -9943,7 +9943,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/pjXl9PoTgJc3Q7ZwcstQs_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/1r1cPGliOrj7yIG2ABQlu_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/oQBqnyDkMigsnU2Ai_sq0_preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -9982,8 +9982,8 @@
     "scaleBasis": "provider-estimated",
     "components": 1,
     "watertight": true,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1320824
+    "previewTriangles": 19984,
+    "previewSizeBytes": 534760
    },
    "quality": {
     "technical": {
@@ -10050,7 +10050,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/pBZaVKOBn6fUpcFEdyh3I_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/5NhWiFQU4tVP9VtsO7o9A_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/zZCgWPfsyd_ZBafe9X8i__preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -10089,8 +10089,8 @@
     "scaleBasis": "provider-estimated",
     "components": 1,
     "watertight": true,
-    "previewTriangles": 49989,
-    "previewSizeBytes": 1245072
+    "previewTriangles": 19992,
+    "previewSizeBytes": 495248
    },
    "quality": {
     "technical": {
@@ -10154,7 +10154,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/h5ORTwTkDF1y1g1grhNlA_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/SQBSFPIbcWQg5soIexhXI_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/Y4SlNuSXqVZJOcgnxFL_k_preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -10193,8 +10193,8 @@
     "scaleBasis": "provider-estimated",
     "components": 1,
     "watertight": true,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1306320
+    "previewTriangles": 19993,
+    "previewSizeBytes": 516976
    },
    "quality": {
     "technical": {
@@ -10260,7 +10260,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/928Ap0XuyVxwN7mrq0ZFb_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/nohCawkNRXm9N3t-gKcna_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/8lp6M-T2sSqDdwEFWyu_8_preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -10299,8 +10299,8 @@
     "scaleBasis": "provider-estimated",
     "components": 1,
     "watertight": true,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1171868
+    "previewTriangles": 19999,
+    "previewSizeBytes": 488504
    },
    "quality": {
     "technical": {
@@ -10368,7 +10368,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/jsKbII-Qa000SVOLR-34m_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/_Dp9iCwnbhBw7S3JAWQY0_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/uph4moY3oswpjniYpB3Qy_preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -10393,8 +10393,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 6336840,
-    "previewTriangles": 49986,
-    "previewSizeBytes": 1310320
+    "previewTriangles": 19993,
+    "previewSizeBytes": 455680
    },
    "quality": {},
    "license": {
@@ -10410,7 +10410,7 @@
     "model": "https://v3b.fal.media/files/b/0ab5b881/dOhB6t8tahLR_avziVoyf_web.glb",
     "views": [],
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/_TbeO5jBiuC0csPHDl5zj_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/n3BRn5BNeYbNCaI_JJSu8_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/Q9a0y1reZLiklP5JUdSgq_preview.glb"
    },
    "id": "industrial-centrifugal-pump-001",
    "name": "Centrifugal Pump",
@@ -10454,8 +10454,8 @@
     "scaleBasis": "provider-estimated",
     "components": 1,
     "watertight": true,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1235428
+    "previewTriangles": 19990,
+    "previewSizeBytes": 517672
    },
    "quality": {
     "technical": {
@@ -10519,7 +10519,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/YIcDXh6YtBmnoaxsoQzE__og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/ekXt9MKVF5yGu2HgvKThm_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/LeaeKCEtONIG5V91TCy3C_preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -10558,8 +10558,8 @@
     "scaleBasis": "provider-estimated",
     "components": 1,
     "watertight": true,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1108096
+    "previewTriangles": 20000,
+    "previewSizeBytes": 466392
    },
    "quality": {
     "technical": {
@@ -10628,7 +10628,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/TvM1lH59H5NCXwUWGITwg_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/uRaNTfFf-UyxFAnTS_c4C_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/t1PIN0ZFdmknPEAv57hU6_preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -10667,8 +10667,8 @@
     "scaleBasis": "provider-estimated",
     "components": 1,
     "watertight": true,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1100420
+    "previewTriangles": 19999,
+    "previewSizeBytes": 478768
    },
    "quality": {
     "technical": {
@@ -10736,7 +10736,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/FVn6WB0j1ELPDpnxdtBmK_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/aa2zIpTMDJ_jQKzaGLCXO_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/m9caPVNX0uVYhg5X31ra3_preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -10775,8 +10775,8 @@
     "scaleBasis": "provider-estimated",
     "components": 1,
     "watertight": true,
-    "previewTriangles": 49989,
-    "previewSizeBytes": 1372464
+    "previewTriangles": 19994,
+    "previewSizeBytes": 553624
    },
    "quality": {
     "technical": {
@@ -10845,7 +10845,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/cJEqrMjTVnwlM6z3kZsOC_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/W2jX6MWh61T4pa8koapJp_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/LwOXusoqZM_XUQK0EOoMw_preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -10884,8 +10884,8 @@
     "scaleBasis": "provider-estimated",
     "components": 1,
     "watertight": true,
-    "previewTriangles": 49992,
-    "previewSizeBytes": 1491892
+    "previewTriangles": 19994,
+    "previewSizeBytes": 588588
    },
    "quality": {
     "technical": {
@@ -10954,7 +10954,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a6/Kq4y-gAEZ6uUtCCZZbxDg_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/euBkWMZSLyrDdS_oYvu0I_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/NNC_LfIidijonnmiEqSwN_preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -10993,8 +10993,8 @@
     "scaleBasis": "provider-estimated",
     "components": 1,
     "watertight": true,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1297628
+    "previewTriangles": 20000,
+    "previewSizeBytes": 547728
    },
    "quality": {
     "technical": {
@@ -11061,7 +11061,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/io75rOgJ6yVq6FKbUrs_V_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/UcDhDgNmJgPi9Phol-2Er_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/fYRSdH6QB0tmbsgAqC7nL_preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -11100,8 +11100,8 @@
     "scaleBasis": "provider-estimated",
     "components": 2,
     "watertight": false,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1076008
+    "previewTriangles": 19991,
+    "previewSizeBytes": 465380
    },
    "quality": {
     "technical": {
@@ -11168,7 +11168,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/96XcTAsTypu5BjgKiJCZC_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/UrLWHELbokY5_sgAG46Rs_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/fgKY1hIQhbEqlj5uccWYr_preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -11193,8 +11193,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 6332192,
-    "previewTriangles": 49997,
-    "previewSizeBytes": 1133616
+    "previewTriangles": 19994,
+    "previewSizeBytes": 480308
    },
    "quality": {},
    "license": {
@@ -11210,7 +11210,7 @@
     "model": "https://v3b.fal.media/files/b/0ab5b88e/ob9tdgLc6fV1_J4Dp848v_web.glb",
     "views": [],
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/0hMiwxQwCiry4YwsMonev_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/u9eTlg_v-TmibqaCBIAau_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/F_A5DNyHnbmjzIe3ZbOo5_preview.glb"
    },
    "id": "industrial-pipe-tee-001",
    "name": "Flanged Pipe Tee",
@@ -11240,8 +11240,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 6009740,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1092480
+    "previewTriangles": 20000,
+    "previewSizeBytes": 461868
    },
    "quality": {},
    "license": {
@@ -11257,7 +11257,7 @@
     "model": "https://v3b.fal.media/files/b/0ab5b891/bUkRmPnhDy0-yHpjlWt5v_web.glb",
     "views": [],
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/nEcqNqRllCd3iZCrqmLpG_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/Zx6wrOrALEFE7Z1JyhIeD_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/eigMP1RucGHGaUoUret6b_preview.glb"
    },
    "id": "industrial-expansion-joint-001",
    "name": "Bellows Expansion Joint",
@@ -11301,8 +11301,8 @@
     "scaleBasis": "provider-estimated",
     "components": 1,
     "watertight": true,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1008240
+    "previewTriangles": 19992,
+    "previewSizeBytes": 445560
    },
    "quality": {
     "technical": {
@@ -11369,7 +11369,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/tc-WbNuLNK_nw3n7ud_J-_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/uCGI9A5ovfLHl-QQ_HK-6_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/wVHO2RcJYXbGWNExGpvNQ_preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -11408,8 +11408,8 @@
     "scaleBasis": "provider-estimated",
     "components": 1,
     "watertight": true,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1126016
+    "previewTriangles": 19999,
+    "previewSizeBytes": 481884
    },
    "quality": {
     "technical": {
@@ -11470,7 +11470,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/lPr3AiSB1tW4zu6_lDK0z_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/xQojz8h7kvAM32W6tXjm7_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/XNk8JeN7afnXpla-GBzr3_preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -11509,8 +11509,8 @@
     "scaleBasis": "provider-estimated",
     "components": 1,
     "watertight": true,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1058384
+    "previewTriangles": 19997,
+    "previewSizeBytes": 471680
    },
    "quality": {
     "technical": {
@@ -11578,7 +11578,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/qQ1S_XWFKrSu2W2XlGZKv_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/B8RZxyJEHML3vk2XkOJLc_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/w9VPR5O8E7r39Kfz5RMMi_preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -11617,8 +11617,8 @@
     "scaleBasis": "provider-estimated",
     "components": 1,
     "watertight": true,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1090800
+    "previewTriangles": 19998,
+    "previewSizeBytes": 481008
    },
    "quality": {
     "technical": {
@@ -11680,7 +11680,7 @@
      }
     ],
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/CKbY0jnsBjYYoqkLOEsZP_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/qeSFJdOWvBsTeab_-0sVH_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/KQoKrz3gst9Qw52ozCqWx_preview.glb"
    },
    "generator": {
     "model": "tripo3d/h3.5/text-to-3d",
@@ -11705,8 +11705,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 6608524,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1244040
+    "previewTriangles": 19981,
+    "previewSizeBytes": 503752
    },
    "quality": {},
    "license": {
@@ -11721,7 +11721,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b897/fz8lwy4R2CTfS7Z7L9Bl0_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/V2wxbLvBMVsFoUVOj18xh_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/_c1G3rw54gbprmiV9hL-X_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/quBuzBvmT6w-pJgqcxgfA_preview.glb"
    },
    "id": "trial-character-helmet",
    "name": "Helmet",
@@ -11750,8 +11750,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 6475712,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1160360
+    "previewTriangles": 19992,
+    "previewSizeBytes": 474720
    },
    "quality": {},
    "license": {
@@ -11766,7 +11766,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b897/vPw-qJ_YtJ__I5rBdRdev_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/e5YaNGPEtxOYppU9PhzrX_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/TI8eyPoNZ_bZJfNhLII40_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/uZGqWLoo1AGqaa5Bhf3We_preview.glb"
    },
    "id": "trial-character-backpack",
    "name": "Backpack",
@@ -11795,8 +11795,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8564372,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1566908
+    "previewTriangles": 19999,
+    "previewSizeBytes": 667832
    },
    "quality": {},
    "license": {
@@ -11811,7 +11811,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b898/NwqxJUV04M1-blZ3KWCeh_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/qwnturAjwRZlKD1CMQe2U_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/ZwMcJOHH7IJYzdRjxvpwe_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/SfT_xl9c1104P3EB0orlD_preview.glb"
    },
    "id": "trial-character-hair",
    "name": "Hair",
@@ -11840,8 +11840,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 6667712,
-    "previewTriangles": 49983,
-    "previewSizeBytes": 1258376
+    "previewTriangles": 19984,
+    "previewSizeBytes": 505220
    },
    "quality": {},
    "license": {
@@ -11856,7 +11856,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b899/ZqhyvSmikzms6cq1a9jkV_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/inE8Hh44WczU60pm20InX_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/4VbEACy2mvu7XR7M0dSdA_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/i_tXASxTkoYcVUCGYOKkW_preview.glb"
    },
    "id": "trial-character-pauldron",
    "name": "Pauldron",
@@ -11885,8 +11885,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 7028052,
-    "previewTriangles": 49998,
-    "previewSizeBytes": 1259824
+    "previewTriangles": 20000,
+    "previewSizeBytes": 511220
    },
    "quality": {},
    "license": {
@@ -11901,7 +11901,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b899/9-M5exQGTi-3ErJ5Hs0E0_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/qc2XI2pwdp_dgx5qC1Z4F_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/5w-pSwCXY_UyKcqlt7F3g_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/y5BU3_qGQfCMjPN43NBWR_preview.glb"
    },
    "id": "trial-creature-horn",
    "name": "Horn",
@@ -11930,8 +11930,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 6074784,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1133760
+    "previewTriangles": 19998,
+    "previewSizeBytes": 457640
    },
    "quality": {},
    "license": {
@@ -11946,7 +11946,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b89a/523R8sFFU2Q6ZQjdH0IO7_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/WAtRK0o2Vh6QxxgtTOMwX_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/2hJyNi_AQ1UIf770KAlai_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/aCTLYlLQFcpygmLGghRQH_preview.glb"
    },
    "id": "trial-creature-wing",
    "name": "Wing",
@@ -11975,8 +11975,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8395036,
-    "previewTriangles": 49998,
-    "previewSizeBytes": 1765772
+    "previewTriangles": 19996,
+    "previewSizeBytes": 683856
    },
    "quality": {},
    "license": {
@@ -11991,7 +11991,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b89b/H68vJ3YlOShvCRedzzMwv_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/Sympoxw0xr89AUOCWMI7i_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/IoLRohKQj4dE5bzqLnDcr_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/g_XTybMfIw99qlxBabvu6_preview.glb"
    },
    "id": "trial-architecture-door",
    "name": "Door",
@@ -12020,8 +12020,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 6558652,
-    "previewTriangles": 49990,
-    "previewSizeBytes": 1387648
+    "previewTriangles": 19997,
+    "previewSizeBytes": 528016
    },
    "quality": {},
    "license": {
@@ -12036,7 +12036,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b89e/62ScwVqvIDtzuSOzfhqlZ_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/1xNJFMf-zf_A9-DOS2DWM_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c900/uME3UikKdsKGhD9jbClnd_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/_gKqFWydHo0P7xpEiq6Yn_preview.glb"
    },
    "id": "trial-architecture-column",
    "name": "Column",
@@ -12065,8 +12065,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8061808,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1645708
+    "previewTriangles": 19998,
+    "previewSizeBytes": 601488
    },
    "quality": {},
    "license": {
@@ -12081,7 +12081,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b89f/-8deXVZH7SfeMyP4ucDLA_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/ithxIZlW6kGmrqjbEY8de_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c901/Pj36dHlzAlvDcb0VORTp8_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/FawvFFQv3YCUvGTlS005o_preview.glb"
    },
    "id": "trial-architecture-staircase",
    "name": "Staircase",
@@ -12110,8 +12110,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 9075212,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1731584
+    "previewTriangles": 20000,
+    "previewSizeBytes": 639184
    },
    "quality": {},
    "license": {
@@ -12126,7 +12126,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b8a2/UjtH0lKSI2pUbFYSUa2bw_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/CrUCDEgSiW1Ez0Dpiuh_F_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c901/12QBAnQYpLM_9mOj-TtHS_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/YTbI21E8etpr6R3LICDuc_preview.glb"
    },
    "id": "trial-nature-boulder",
    "name": "Boulder",
@@ -12155,8 +12155,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 8428532,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1728064
+    "previewTriangles": 20000,
+    "previewSizeBytes": 659312
    },
    "quality": {},
    "license": {
@@ -12171,7 +12171,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b8a3/6AYg8mTlbdmHuJsEOmt2o_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/yuGgtGZq4UmtUG3f7KPTU_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c901/fZNTPdYS5gRhA5QFbweat_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/_e5IaHKw161W9mPxiRK0K_preview.glb"
    },
    "id": "trial-nature-stump",
    "name": "Stump",
@@ -12200,8 +12200,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8359700,
-    "previewTriangles": 49995,
-    "previewSizeBytes": 1784496
+    "previewTriangles": 19987,
+    "previewSizeBytes": 612792
    },
    "quality": {},
    "license": {
@@ -12216,7 +12216,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b8a5/Dnp0KGHxdwuDMuo5K4Yeq_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/KqLIeNLY-IP-buKw3uPow_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c901/hE0w1xuzvryFSeW3QfTi9_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/dtpbRQzb93qCetR8d5NQV_preview.glb"
    },
    "id": "trial-prop-chair",
    "name": "Chair",
@@ -12245,8 +12245,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8246728,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1716116
+    "previewTriangles": 19999,
+    "previewSizeBytes": 673592
    },
    "quality": {},
    "license": {
@@ -12261,7 +12261,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b8a5/mH53c4A3JZfy3rMctdAoT_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/ixgv_C2OtYMAOiHTuHu2I_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c901/iIufnI15LRe-u-Fx3g_q6_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/6gTqETX9OXmjZs3nrHWPy_preview.glb"
    },
    "id": "trial-prop-microscope",
    "name": "Microscope",
@@ -12290,8 +12290,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8077276,
-    "previewTriangles": 49996,
-    "previewSizeBytes": 1304288
+    "previewTriangles": 19991,
+    "previewSizeBytes": 535376
    },
    "quality": {},
    "license": {
@@ -12306,7 +12306,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b8a7/E5RwCU-IPiiZEiCgk3P_G_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/BrVggfBpJNmW5MsEZgexX_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c901/Rjei1WhbylHcZOWYvo6ER_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/bEGwteOOyABM7_lKlSbYu_preview.glb"
    },
    "id": "compare-valve-meshy-text",
    "name": "Gate Valve",
@@ -12335,8 +12335,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 4766720,
-    "previewTriangles": 49864,
-    "previewSizeBytes": 975752
+    "previewTriangles": 19856,
+    "previewSizeBytes": 389332
    },
    "quality": {},
    "license": {
@@ -12351,7 +12351,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b8a7/cPyLLatFphpJNLxerkreC_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/9FyWGalnZ3i5fwje1eB78_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c901/VhaVFCNnWrGMLXJgfuqE__preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/6Cj0rL1R-Rep6x2UXklJE_preview.glb"
    },
    "id": "compare-valve-hunyuan",
    "name": "Gate Valve",
@@ -12380,8 +12380,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 5295872,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1060948
+    "previewTriangles": 19999,
+    "previewSizeBytes": 447908
    },
    "quality": {},
    "license": {
@@ -12396,7 +12396,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b8a9/vd9MaOqZJTW7MaS-0DtN__web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/XGqytJeZgkynuUAm3sFVz_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c901/CIwEgxfVJOJLOTXmMxqhn_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/xmgQnlY30VbEmWxnhfL2V_preview.glb"
    },
    "id": "compare-valve-rodin",
    "name": "Gate Valve",
@@ -12424,7 +12424,9 @@
      0.9585
     ],
     "webTriangles": 4768,
-    "webSizeBytes": 1395572
+    "webSizeBytes": 1395572,
+    "previewTriangles": 4768,
+    "previewSizeBytes": 134492
    },
    "quality": {},
    "license": {
@@ -12438,7 +12440,8 @@
     "turn": "https://v3b.fal.media/files/b/0ab5b8a9/yFVkdcpwCCNkZSEEIRES5_turn.webp",
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b8a9/bKIX6OdgdCK4qINSLsRYh_web.glb",
-    "og": "https://v3b.fal.media/files/b/0ab5c0a7/3OSQHL4nLdAHgZvLnywvQ_og.png"
+    "og": "https://v3b.fal.media/files/b/0ab5c0a7/3OSQHL4nLdAHgZvLnywvQ_og.png",
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/LmYO6CY0UawG0netw7Qjs_preview.glb"
    },
    "id": "compare-valve-tripo-p2",
    "name": "Gate Valve",
@@ -12467,8 +12470,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8498736,
-    "previewTriangles": 49992,
-    "previewSizeBytes": 1343424
+    "previewTriangles": 19975,
+    "previewSizeBytes": 548504
    },
    "quality": {},
    "license": {
@@ -12483,7 +12486,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b8aa/pqbBssdXOzxTksRfjE5Ff_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/kfXtbg9vQ1sdfe4FA0Wkw_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c901/IgPidHSqMBhiuXK1iBTGA_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/7LQfcVBtxretIOKn_ClSn_preview.glb"
    },
    "id": "compare-valve-meshy-image",
    "name": "Gate Valve",
@@ -12512,8 +12515,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 4501628,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 801424
+    "previewTriangles": 19998,
+    "previewSizeBytes": 321140
    },
    "quality": {},
    "license": {
@@ -12528,7 +12531,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b8aa/tXLYXg9AGCUDFp6bNOjkZ_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/QCxdrn6tjIfMSx_W1qIF2_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c901/WQPSVvBQBM_OOeqjgBzHI_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/NJX2sa0k7AakqSGASGGP9_preview.glb"
    },
    "id": "compare-valve-idol-max",
    "name": "Gate Valve",
@@ -12557,8 +12560,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8868036,
-    "previewTriangles": 49999,
-    "previewSizeBytes": 1758112
+    "previewTriangles": 20000,
+    "previewSizeBytes": 712192
    },
    "quality": {},
    "license": {
@@ -12573,7 +12576,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b8ac/G8qinUxVlp6gcY7RF1VwX_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/Zyova6oerTiXaMPQWxgBu_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c901/e4LIkF5cfLMfj8GuAXMew_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/lRX_TCkKO64ZLyO8sMydM_preview.glb"
    },
    "id": "compare-valve-trellis2",
    "name": "Gate Valve",
@@ -12602,8 +12605,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 8615604,
-    "previewTriangles": 49986,
-    "previewSizeBytes": 1238672
+    "previewTriangles": 19966,
+    "previewSizeBytes": 506532
    },
    "quality": {},
    "license": {
@@ -12618,7 +12621,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b8ac/-foqx3CP3xeGebC8aA1Eu_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/3HcZ1NYnJ0yH_GHNral6w_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c901/BeZCEXQWlg7bHrasol6pM_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/tsR6XkOVEu_ReVr-v0dcg_preview.glb"
    },
    "id": "compare-servo-meshy-1",
    "name": "Servo Motor",
@@ -12647,8 +12650,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 8494672,
-    "previewTriangles": 50000,
-    "previewSizeBytes": 1263072
+    "previewTriangles": 19967,
+    "previewSizeBytes": 512536
    },
    "quality": {},
    "license": {
@@ -12663,7 +12666,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b8ad/7XKCdL43lGnNTkaebtRaR_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/y7CaBGgq_W20mV8qrjPRK_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c901/aX4deikH-xqnEslMvbs0z_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2de/gy7lvSPUc_IMYSBYuUEPH_preview.glb"
    },
    "id": "compare-servo-meshy-2",
    "name": "Servo Motor",
@@ -12691,7 +12694,9 @@
      0.62592
     ],
     "webTriangles": 150000,
-    "webSizeBytes": 4064648
+    "webSizeBytes": 4064648,
+    "previewTriangles": 19942,
+    "previewSizeBytes": 323752
    },
    "quality": {},
    "license": {
@@ -12705,7 +12710,8 @@
     "turn": "https://v3b.fal.media/files/b/0ab5b8ae/dhciF86LAcdwjbxGx7K7J_turn.webp",
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b8ae/RTCwCHDIEq-nsDR_uTzIC_web.glb",
-    "og": "https://v3b.fal.media/files/b/0ab5c0a7/sLhecGdaxYWhMcWlOhWR7_og.png"
+    "og": "https://v3b.fal.media/files/b/0ab5c0a7/sLhecGdaxYWhMcWlOhWR7_og.png",
+    "preview": "https://v3b.fal.media/files/b/0ab5d2df/WFGiiSjNfpxj4uyYZMMpT_preview.glb"
    },
    "id": "compare-servo-hunyuan-1",
    "name": "Servo Motor",
@@ -12734,8 +12740,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 4250912,
-    "previewTriangles": 49966,
-    "previewSizeBytes": 850724
+    "previewTriangles": 19996,
+    "previewSizeBytes": 340028
    },
    "quality": {},
    "license": {
@@ -12750,7 +12756,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b8af/ehrSoq-fSJKhscxL0CNua_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/9FntNjPNJiIOkXPMgpqYv_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c901/51KKHbMh7nHrwqiT6M0Vv_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2df/GgqfF1w3bzwbB-8h9iu8h_preview.glb"
    },
    "id": "compare-servo-hunyuan-2",
    "name": "Servo Motor",
@@ -12779,8 +12785,8 @@
     ],
     "webTriangles": 149999,
     "webSizeBytes": 9035096,
-    "previewTriangles": 49996,
-    "previewSizeBytes": 1265596
+    "previewTriangles": 19926,
+    "previewSizeBytes": 504484
    },
    "quality": {},
    "license": {
@@ -12795,7 +12801,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b8b0/21JGgJuC1nC1nvxPdry_M_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/ZTQc3WqazgNG7p8DIa2Yr_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c901/3Fs4aDAD7-G3SsnQy7YkA_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2df/omtrxdb_pu3cmoSNL0rx3_preview.glb"
    },
    "id": "compare-coupling-meshy-1",
    "name": "Shaft Coupling",
@@ -12824,8 +12830,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 11299960,
-    "previewTriangles": 49998,
-    "previewSizeBytes": 1648384
+    "previewTriangles": 19999,
+    "previewSizeBytes": 641904
    },
    "quality": {},
    "license": {
@@ -12840,7 +12846,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b8b0/fDyPDBZ1ulB5a90F_VyKb_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/iMNY7jeQeTG60WAEOOG5I_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c901/4c4O52qXbj9_sAtOAY7q-_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2df/DGVPhFcRm8f4J5d4FgmfD_preview.glb"
    },
    "id": "compare-coupling-meshy-2",
    "name": "Shaft Coupling",
@@ -12869,8 +12875,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 4423304,
-    "previewTriangles": 49840,
-    "previewSizeBytes": 899684
+    "previewTriangles": 19950,
+    "previewSizeBytes": 365588
    },
    "quality": {},
    "license": {
@@ -12885,7 +12891,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b8b1/kb7kYoVjuW6JscWLsou0H_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/jZb9HuDKsW72eYc2Q5uHj_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c901/2ROq1QVPzy8NygYjIZYpQ_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2df/J8I-utn0fYzbYffWOxswI_preview.glb"
    },
    "id": "compare-coupling-hunyuan-1",
    "name": "Shaft Coupling",
@@ -12914,8 +12920,8 @@
     ],
     "webTriangles": 150000,
     "webSizeBytes": 4379936,
-    "previewTriangles": 49960,
-    "previewSizeBytes": 885140
+    "previewTriangles": 20000,
+    "previewSizeBytes": 363732
    },
    "quality": {},
    "license": {
@@ -12930,7 +12936,7 @@
     "turnFrames": 12,
     "model": "https://v3b.fal.media/files/b/0ab5b8b1/qwk_LG1b2g8fzBQYLyZlT_web.glb",
     "og": "https://v3b.fal.media/files/b/0ab5c0a7/QbzN8XuFltsr5nEZJOPmt_og.png",
-    "preview": "https://v3b.fal.media/files/b/0ab5c901/w2D8dou8lbckFg1Wx7lAM_preview.glb"
+    "preview": "https://v3b.fal.media/files/b/0ab5d2df/lKJMesCmT5S-RV1yQOfly_preview.glb"
    },
    "id": "compare-coupling-hunyuan-2",
    "name": "Shaft Coupling",
